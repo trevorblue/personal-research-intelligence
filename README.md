@@ -1,14 +1,7 @@
-```
-┌──────────────────────────────────────────────────────────────────────┐
-│                                                                      │
-│   P E R S O N A L   R E S E A R C H   I N T E L L I G E N C E        │
-│                                                                      │
-│   ·  a research second brain, built ten times over  ·                │
-│                                                                      │
-└──────────────────────────────────────────────────────────────────────┘
-     status  phase 00 · architecture          licence  MIT
-     cost    $0–10 / month through phase 09   built    progressively, on purpose
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/banner-dark.svg">
+  <img alt="Personal Research Intelligence — a research second brain, built ten times over" src="docs/assets/banner-light.svg">
+</picture>
 
 An AI system that researches continuously, turns what it finds into **structured
 knowledge with provenance**, remembers it, tells you what you're missing, and
@@ -22,16 +15,10 @@ each pass. The system is the syllabus.
 
 ## The four loops
 
-```mermaid
-flowchart LR
-    W[external world<br/>papers · web · code · datasets] --> R
-    R[RESEARCH<br/>find · read · analyse] --> K[KNOWLEDGE<br/>extract · verify · connect]
-    K --> D[RECOMMENDATION<br/>monitor · rank · surface]
-    K --> B[BUILD<br/>spec · code · experiment]
-    D --> K
-    B -->|results become knowledge| K
-    K --> U([you — ask, and get sourced answers])
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/loops-dark.svg">
+  <img alt="World feeds Research, which feeds the Knowledge core, which feeds Recommendation, You, and Build — with Recommendation and Build feeding results back into Knowledge" src="docs/assets/loops-light.svg">
+</picture>
 
 |  | it **is** | it is **not** |
 |---|---|---|
@@ -74,9 +61,21 @@ removes, it isn't a rebuild — it's scope creep.
 | **09** | **a LoRA adapter** | one proven weak spot, fixed | PEFT, dataset curation |
 | **10** | **a deployed service** | someone else can use it | FastAPI, observability, CI/CD |
 
+### What actually gets rebuilt
+
+Read this the way you'd read a build matrix. Every row is a subsystem; every
+column is the same product, re-implemented. Filled squares are where a subsystem
+is introduced, outlined squares where it is torn down and rebuilt, dots where it
+carries over untouched. Most rows are mostly dots — that is the point.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/system-map-dark.svg">
+  <img alt="Matrix of nineteen subsystems against eleven phases, showing where each subsystem is introduced, rebuilt, or carried unchanged" src="docs/assets/system-map-light.svg">
+</picture>
+
 ### How to read a phase
 
-```
+```text
 datasheet ....... status, stack, what it replaces, what survives, the gate
 prose ........... what we build, and how
 diagram ......... the system as it stands at this phase
@@ -89,7 +88,7 @@ resources ....... learn (depth) · teach (for onboarding a collaborator)
 
 # 00 · Architecture and documentation
 
-```
+```text
 STATUS ......... done
 BUILDS ......... the design every later phase implements
 STACK .......... prose, diagrams, argument
@@ -111,7 +110,7 @@ changing your mind is free.
 
 # 01 · The n8n prototype
 
-```
+```text
 STATUS ......... next up
 BUILDS ......... one research query travelling the whole pipeline
 STACK .......... n8n · arXiv API · LLM API · Qdrant · SQLite · Telegram
@@ -203,7 +202,7 @@ docker compose up -d      # n8n :5678 · qdrant :6333
 
 # 02 · Raw Python RAG
 
-```
+```text
 STATUS ......... not started
 BUILDS ......... the same pipeline, no workflow tool, no framework
 STACK .......... Python · httpx · Sentence Transformers · PyMuPDF · Qdrant · pytest
@@ -291,7 +290,7 @@ flowchart LR
 
 # 03 · Framework integration
 
-```
+```text
 STATUS ......... not started
 BUILDS ......... the pipeline re-expressed on LangChain, then LangGraph if warranted
 STACK .......... LangChain · LangGraph (conditional)
@@ -355,7 +354,7 @@ flowchart TD
 
 # 04 · Agent system
 
-```
+```text
 STATUS ......... not started
 BUILDS ......... a single agent with tools, and the state to run a research session
 STACK .......... LangGraph agent loop · typed tools · permission levels
@@ -422,7 +421,7 @@ flowchart TD
 
 # 05 · Persistent second brain
 
-```
+```text
 STATUS ......... not started
 BUILDS ......... the knowledge core — structured, sourced, trust-graded, temporal
 STACK .......... SQLite/Postgres · Qdrant · Obsidian vault · GROBID
@@ -492,7 +491,7 @@ flowchart LR
 
 # 06 · Proactive recommendations
 
-```
+```text
 STATUS ......... not started
 BUILDS ......... the loop that makes it come to you
 STACK .......... scheduler · scoring model · feedback store · notifier
@@ -553,7 +552,7 @@ flowchart TD
 
 # 07 · Build integration
 
-```
+```text
 STATUS ......... not started
 BUILDS ......... the bridge from knowledge to running code
 STACK .......... context assembler · spec generator · coding agent
@@ -603,7 +602,7 @@ flowchart LR
 
 # 08 · Evaluation and optimisation
 
-```
+```text
 STATUS ......... practised from phase 02, systematised here
 BUILDS ......... a standing benchmark suite across every subsystem
 STACK .......... RAGAS · DeepEval · promptfoo · ir_measures
@@ -656,7 +655,7 @@ flowchart TD
 
 # 09 · Fine-tuning research
 
-```
+```text
 STATUS ......... conditional — only if phase 08 proves a specific failure mode
 BUILDS ......... one LoRA/QLoRA adapter for one proven weak spot
 STACK .......... PEFT · TRL · Unsloth or Axolotl · Mistral 7B / Llama 3.1 8B class
@@ -705,7 +704,7 @@ flowchart LR
 
 # 10 · Production
 
-```
+```text
 STATUS ......... not started
 BUILDS ......... a deployed, observable, multi-user service
 STACK .......... FastAPI · ARQ + Redis · OpenTelemetry · Docker · CI/CD
@@ -757,7 +756,7 @@ flowchart TD
 
 These hold across every phase. Violating one is an [ADR](docs/decisions/), not a commit.
 
-```
+```text
 01  knowledge is not documents        documents are evidence; we reason over what we extract
 02  every claim carries provenance    source, section, confidence, date, verification state
 03  AI-extracted is not verified      unverified → AI → cross-checked → human → trusted
@@ -777,7 +776,7 @@ These hold across every phase. Violating one is an [ADR](docs/decisions/), not a
 
 ## Layout
 
-```
+```text
 personal-research-intelligence/
 ├── README.md ....................... this file
 ├── docker-compose.yml .............. Qdrant + n8n, local dev
@@ -843,6 +842,6 @@ autonomy has a baseline to beat. A suggested ten-week track is in
 
 ---
 
-```
+```text
 MIT · docs/master-blueprint.md for the full design
 ```
