@@ -1,0 +1,61 @@
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data (don't commit large files or personal data)
+*.pdf
+*.csv
+data/
+knowledge_vault/
+obsidian_vault/
+
+# Docker
+docker-compose.override.yml
+
+# Qdrant data
+qdrant_storage/
+
+# n8n data
+n8n_data/
+
+# Logs
+*.log
+logs/
+
+# Model files (too large for git)
+*.bin
+*.pt
+*.onnx
+*.safetensors
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
