@@ -1,196 +1,225 @@
-<div align="center">
+```
+┌──────────────────────────────────────────────────────────────────────┐
+│                                                                      │
+│   P E R S O N A L   R E S E A R C H   I N T E L L I G E N C E        │
+│                                                                      │
+│   ·  a research second brain, built ten times over  ·                │
+│                                                                      │
+└──────────────────────────────────────────────────────────────────────┘
+     status  phase 00 · architecture          licence  MIT
+     cost    $0–10 / month through phase 09   built    progressively, on purpose
+```
 
-# 🧠 Personal Research Intelligence System
+An AI system that researches continuously, turns what it finds into **structured
+knowledge with provenance**, remembers it, tells you what you're missing, and
+hands that accumulated context to a coding environment when you want to build
+something.
 
-**A persistent AI that researches for you, remembers what matters, tells you what you're missing, and helps you build from what it learns.**
-
-![status](https://img.shields.io/badge/status-Phase%200%20·%20Architecture-1f6feb)
-![license](https://img.shields.io/badge/license-MIT-2ea043)
-![built as](https://img.shields.io/badge/built%20as-a%20learning%20project-8957e5)
-![cost](https://img.shields.io/badge/dev%20cost-%240–10%2Fmo-2ea043)
-
-</div>
+It is deliberately built **ten times**. Same product, next layer of technology
+each pass. The system is the syllabus.
 
 ---
 
-## What this is
-
-A **research second brain** — not a chatbot, not a PDF search box, not a paper feed.
-
-It runs four loops that feed each other:
+## The four loops
 
 ```mermaid
 flowchart LR
-    W[External world<br/>papers · web · code · datasets] --> R
-    R[🔎 Research<br/>find · read · analyse] --> K[📚 Knowledge<br/>extract · verify · connect]
-    K --> D[📡 Recommendation<br/>monitor · rank · surface]
-    K --> B[🔨 Build<br/>spec · code · experiment]
+    W[external world<br/>papers · web · code · datasets] --> R
+    R[RESEARCH<br/>find · read · analyse] --> K[KNOWLEDGE<br/>extract · verify · connect]
+    K --> D[RECOMMENDATION<br/>monitor · rank · surface]
+    K --> B[BUILD<br/>spec · code · experiment]
     D --> K
     B -->|results become knowledge| K
-    K --> U([You — ask questions, get sourced answers])
+    K --> U([you — ask, and get sourced answers])
 ```
 
-| It **is** | It is **not** |
-|---|---|
-| A system that turns evidence into structured, sourced knowledge | A RAG chatbot over PDFs |
-| Proactive — it comes to you with what's worth your attention | A paper-recommendation feed |
-| A model of *what you know* and *what you're missing* | A pile of AI summaries |
-| A bridge from research → project spec → working code | A framework demo |
-| Built by hand, one layer at a time, to actually learn the stack | An autonomous agent that acts without approval |
+|  | it **is** | it is **not** |
+|---|---|---|
+| 01 | a system that turns evidence into sourced, structured knowledge | a RAG chatbot over PDFs |
+| 02 | proactive — it brings you what deserves your attention | a paper-recommendation feed |
+| 03 | a model of what *you* know, and what you're missing | a pile of AI summaries |
+| 04 | a bridge from research to project spec to working code | a framework demo |
+| 05 | built by hand, one layer at a time, to actually learn the stack | an agent that acts without your approval |
 
-Full design: **[docs/master-blueprint.md](docs/master-blueprint.md)** · vision, architecture, knowledge model, agent design, evaluation, collaboration → [`docs/`](docs/).
+Design in full: **[docs/master-blueprint.md](docs/master-blueprint.md)** ·
+Everything to read and study: **[docs/resources.md](docs/resources.md)**
 
 ---
 
-## How we build it: **the same system, ten times**
-
-The single most important idea in this project:
+## The method
 
 > **Every phase rebuilds the same product with the next layer of technology.**
-> We are not adding random features. We are re-implementing one spine — and each
-> re-implementation teaches one slice of the AI/ML stack. We adopt the next
-> technology only when evaluation proves the current one can't keep up.
+>
+> Not a feature backlog. One spine, re-implemented — and each re-implementation
+> forces one slice of the stack to become properly understood. A technology is
+> adopted only when evaluation shows the current one can no longer keep up.
 
-So each phase below is written the same way:
+That is why each phase below is written as a **delta**: what got swapped out,
+what got added, and what survived untouched. If a phase can't state what it
+removes, it isn't a rebuild — it's scope creep.
 
-- **Goal** — one sentence.
-- **What we build** — the concrete deliverable.
-- **The pipeline at this phase** — a diagram of the system *as it stands now*.
-- **Stack** — what it's built with, and why.
-- **How we build it** — the actual steps.
-- **What changes from the previous phase** — swapped · removed · added.
-- **What carries over unchanged** — so it's clear this is evolution, not a restart.
-- **You'll learn** — the concepts this phase forces you to understand.
-- **Exit gate** — the bar you must clear before moving on.
+### At a glance
 
-### The whole roadmap at a glance
-
-| Phase | We rebuild the system with… | New capability unlocked | You learn |
+| # | rebuilt with | unlocks | you learn |
 |---|---|---|---|
-| **0** | Words — architecture & docs | A shared, agreed design | System & knowledge modelling |
-| **1** | **n8n** visual workflow | First end-to-end research pipeline | APIs, RAG mechanics, orchestration |
-| **2** | **Raw Python**, no frameworks | Full control of every component | RAG from first principles |
-| **3** | **LangChain → LangGraph** | Stateful, branching orchestration | What frameworks abstract |
-| **4** | An **agent** + tools | The system decides what to do | Planning, tool use, controlled autonomy |
-| **5** | A **persistent knowledge core** | Real long-term memory with provenance | Knowledge representation, trust, Obsidian |
-| **6** | A **recommendation engine** | It comes to you, proactively | Ranking, feedback loops, attention |
-| **7** | A **build bridge** to a coding agent | Research → project spec → code | Context assembly, spec generation |
-| **8** | A **benchmark suite** | Measured quality, not vibes | Evaluation methodology, A/B testing |
-| **9** | A **fine-tuned adapter** (LoRA/QLoRA) | A model tuned to one proven weak spot | PEFT, dataset curation, honest comparison |
-| **10** | A **production service** | Deployed, monitored, multi-user | FastAPI, observability, CI/CD |
+| **00** | words — architecture and docs | an agreed design | system and knowledge modelling |
+| **01** | **n8n**, visually | first end-to-end pipeline | APIs, RAG mechanics, orchestration |
+| **02** | **raw Python**, no frameworks | control of every component | RAG from first principles |
+| **03** | **LangChain → LangGraph** | stateful, branching flow | what frameworks abstract |
+| **04** | **an agent** and tools | the system decides its own path | planning, tool use, bounded autonomy |
+| **05** | **a knowledge core** | real memory, with provenance | knowledge representation, trust |
+| **06** | **a scoring loop** | it comes to you, unprompted | ranking, feedback, attention |
+| **07** | **a build bridge** | research becomes running code | context assembly, spec generation |
+| **08** | **a benchmark suite** | measured quality, not vibes | evaluation methodology |
+| **09** | **a LoRA adapter** | one proven weak spot, fixed | PEFT, dataset curation |
+| **10** | **a deployed service** | someone else can use it | FastAPI, observability, CI/CD |
 
-> Directories currently exist for a subset of these (`phase-01-n8n` … `phase-06-finetuning`).
-> They will be realigned to the ten phases above — see [master-blueprint §18.3](docs/master-blueprint.md).
+### How to read a phase
+
+```
+datasheet ....... status, stack, what it replaces, what survives, the gate
+prose ........... what we build, and how
+diagram ......... the system as it stands at this phase
+delta ........... a literal diff against the phase before
+resources ....... learn (depth) · teach (for onboarding a collaborator)
+```
+
+---
+---
+
+# 00 · Architecture and documentation
+
+```
+STATUS ......... done
+BUILDS ......... the design every later phase implements
+STACK .......... prose, diagrams, argument
+REPLACES ....... nothing
+SURVIVES ....... all of it — this is the spec
+GATE ........... both collaborators have read and agreed it
+```
+
+Vision, master blueprint, knowledge model, agent design, evaluation framework,
+roadmap, collaboration rules, and the first Architecture Decision Record. No
+product code. The point is to make the expensive decisions on paper, where
+changing your mind is free.
+
+**Learn** — [Building Effective AI Agents](https://www.anthropic.com/engineering/building-effective-agents) (Anthropic) for the simplicity argument that governs the whole roadmap · [Knowledge Graphs](https://arxiv.org/abs/2003.02320) (Hogan et al.), chapters on identity, context and provenance · [How to Take Smart Notes](https://takesmartnotes.com/) for why atomicity and linking matter · [Architecture Patterns with Python](https://www.cosmicpython.com/), free online, for the repository/service-layer shape of the knowledge core.
+
+**Teach** — [Generative AI for Beginners](https://github.com/microsoft/generative-ai-for-beginners) (Microsoft, 21 lessons, MIT) · [Learn Git Branching](https://learngitbranching.js.org/) before the first PR.
 
 ---
 
-## Phase 0 — Architecture & Documentation
+# 01 · The n8n prototype
 
-> **Goal.** Agree on *what* we're building and *how it progresses* before writing a line of product code.
-
-**What we build.** The `docs/` tree: vision, master blueprint, knowledge model, agent design, evaluation framework, roadmap, collaboration guide, and the first Architecture Decision Record.
-
-**What carries over.** Everything. These documents are the spec that every later phase implements.
-
-**You'll learn.** How to model a system before building it; why the knowledge model is harder than the AI layer; the difference between architecture and implementation.
-
-**Exit gate.** ✅ Both collaborators have read and agreed the architecture. *(This phase is essentially done.)*
-
----
-
-## Phase 1 — The n8n Prototype
-
-> **Goal.** Get one real research query to travel the entire pipeline — search → analyse → store → notify — using a visual tool where every step is inspectable.
+```
+STATUS ......... next up
+BUILDS ......... one research query travelling the whole pipeline
+STACK .......... n8n · arXiv API · LLM API · Qdrant · SQLite · Telegram
+REPLACES ....... nothing — first running system
+SURVIVES ....... the pipeline shape, re-implemented by every later phase
+GATE ........... explain every node, and the code that would replace it
+```
 
 ### What we build
 
-An **n8n workflow** you trigger with a topic (say *"retrieval-augmented generation evaluation"*). It:
+An n8n workflow you hand a topic — say *retrieval-augmented generation
+evaluation*. It searches arXiv, de-duplicates, asks an LLM to **summarise and
+score each paper for relevance**, extracts metadata and key claims into a
+structured record, stores those records and embeds each summary, then sends you
+a **digest** of what's worth reading.
 
-1. searches arXiv for recent papers on that topic,
-2. de-duplicates the results,
-3. for each paper, asks an LLM to **summarise it and score its relevance** (0–1),
-4. extracts metadata and key claims into a structured record,
-5. stores the records (JSON / SQLite) and embeds each summary into a vector DB,
-6. sends you a **digest** of the top papers over Telegram.
+A genuinely useful tool in a weekend. Deliberately small. n8n is chosen here for
+one reason: **you can watch the data move.** Every intermediate value is visible,
+which is worth a great deal before anyone writes Python.
 
-A working, useful tool in a weekend — deliberately small.
-
-### The pipeline at this phase
+### The pipeline
 
 ```mermaid
 flowchart TD
-    T[Trigger<br/>manual or schedule] --> S[Search arXiv API<br/>by topic + date range]
-    S --> DD[Collect and de-duplicate]
-    DD --> LOOP{For each paper}
-    LOOP --> SUM[LLM node<br/>summarise + relevance score]
-    SUM --> EX[Extract metadata<br/>title · authors · claims]
-    EX --> ST[(Store<br/>JSON / SQLite)]
-    EX --> EM[Embed summary]
-    EM --> QD[(Qdrant<br/>vector DB)]
-    EX --> DG[Build digest]
-    DG --> TG[Send Telegram digest]
+    T[trigger<br/>manual or schedule] --> S[search arXiv<br/>topic + date range]
+    S --> DD[collect and de-duplicate]
+    DD --> LOOP{for each paper}
+    LOOP --> SUM[LLM node<br/>summarise + score relevance]
+    SUM --> EX[extract metadata<br/>title · authors · claims · limitations]
+    EX --> ST[(store<br/>JSON / SQLite)]
+    EX --> EM[embed summary]
+    EM --> QD[(Qdrant)]
+    EX --> DG[assemble digest]
+    DG --> TG[send to Telegram]
 ```
 
 ### Stack
 
-| Tool | Role | Cost |
+| tool | role | cost |
 |---|---|---|
-| **n8n** (self-hosted, Docker) | Visual orchestrator — the "laboratory" | 🟢 free |
-| **arXiv API** | Paper source | 🟢 free |
-| **Anthropic / OpenAI API** | Summarise + score (cheap model) | 🟡 ~$1–5/mo |
-| **Qdrant** (Docker) | Store summary embeddings | 🟢 free |
-| **SQLite / JSON file** | Store structured records | 🟢 free |
-| **Telegram Bot API** | Deliver the digest | 🟢 free |
-
-Bring the infra up with the repo's compose file:
+| n8n, self-hosted via Docker | visual orchestrator — the laboratory | free |
+| arXiv API | paper source, no key, generous limits | free |
+| Anthropic / OpenAI API | summarise and score, cheap tier | ~$1–5/mo |
+| Qdrant, Docker | summary embeddings | free |
+| SQLite / JSON | structured records | free |
+| Telegram Bot API | delivery | free |
 
 ```bash
-cp .env.example .env      # add your API keys
-docker compose up -d      # Qdrant + n8n
-# n8n → http://localhost:5678   ·   Qdrant → http://localhost:6333
+cp .env.example .env      # add your keys
+docker compose up -d      # n8n :5678 · qdrant :6333
 ```
 
 ### How we build it
 
-1. **Import the workflow skeleton** into n8n, or build it node by node following [`docs/learning/01-n8n.md`](docs/learning/01-n8n.md).
-2. **arXiv search node** — HTTP request to the arXiv API; parse the Atom XML; handle pagination and its rate limit.
-3. **De-dupe** — key on arXiv ID; drop anything already in SQLite.
-4. **Loop + LLM node** — one call per paper with a strict prompt that returns JSON: `{summary, relevance, methods, key_claims, limitations}`.
-5. **Storage nodes** — append the JSON record to SQLite; call Qdrant upsert with the embedded summary + payload (id, title, score).
-6. **Digest node** — sort by relevance, take the top N, format Markdown, send to Telegram.
-7. **Export** the finished workflow to `phase-01-n8n/workflows/` and commit it.
+1. **arXiv search node** — HTTP request, parse the Atom XML, respect the rate limit, handle pagination.
+2. **De-duplicate** — key on arXiv ID, drop anything already in SQLite.
+3. **Loop + LLM node** — one call per paper, strict prompt returning `{summary, relevance, methods, key_claims, limitations}`.
+4. **Storage** — append the record to SQLite; upsert the embedded summary to Qdrant with its payload.
+5. **Digest** — sort by relevance, take top N, format, send.
+6. **Export** the workflow JSON to `phase-01-n8n/workflows/` and commit it.
 
-### What changes from Phase 0
+### Delta
 
-| | |
+```diff
+# 01 against 00
++ a running system
++ live API integrations, real rate limits, real failures
++ a vector store with actual data in it
++ a delivery channel
+  unchanged: docs/ remains the spec being implemented
+```
+
+### Resources
+
+**Learn**
+
+| resource | why this one |
 |---|---|
-| ➕ Added | A running system; live API integrations; a vector DB with real data; a notification channel |
-| 🔁 Swapped | Prose architecture → an executable workflow |
-| ➖ Removed | Nothing |
+| [n8n AI workflow tutorial](https://docs.n8n.io/advanced-ai/intro-tutorial/) | Official, current, and exactly our pipeline shape |
+| [arXiv API user manual](https://info.arxiv.org/help/api/user-manual.html) | Read the rate-limit section *before* you write the loop |
+| [Self-hosting n8n with Docker](https://docs.n8n.io/hosting/installation/docker/) | Community Edition, what we're running |
+| [Instructor](https://python.useinstructor.com/) | Structured output done properly — field order is prompt order |
+| [Qdrant concepts](https://qdrant.tech/documentation/concepts/) | Points, collections, payloads. Twenty minutes well spent |
+| [n8n AI workflow templates](https://n8n.io/workflows/?categories=AI) | Read other people's workflows to learn node idioms |
 
-### What carries over unchanged
-
-The `docs/` architecture is the blueprint we're implementing. The knowledge model, the four loops, the cost and security principles — all still govern the build.
-
-### You'll learn
-
-API integration (auth, pagination, rate limits, errors) · prompt engineering for reliable structured output · what an embedding is and how similarity search works · what chunking does · **what RAG actually is** as a mechanism, not a buzzword.
-
-### Exit gate
-
-You can point at **every node** and say exactly what it does and what code would replace it if n8n vanished tomorrow.
+**Teach** — [Qdrant Essentials](https://qdrant.tech/course/essentials/) free course · [tokenizer playground](https://tiktokenizer.vercel.app/) to make context windows and cost concrete · own one node end to end and open the PR for it.
 
 ---
 
-## Phase 2 — Raw Python RAG
+# 02 · Raw Python RAG
 
-> **Goal.** Rebuild Phase 1 in plain Python with **no workflow tool and no framework**, so you own and understand every component.
+```
+STATUS ......... not started
+BUILDS ......... the same pipeline, no workflow tool, no framework
+STACK .......... Python · httpx · Sentence Transformers · PyMuPDF · Qdrant · pytest
+REPLACES ....... n8n, entirely
+SURVIVES ....... sources, LLM APIs, Qdrant and its data, the digest
+GATE ........... explain every component and design choice; baseline metrics exist
+```
 
 ### What we build
 
-The same pipeline — topic in, digest out — as a small Python package with real, separable modules and a test suite. This is where n8n's convenient boxes become code you wrote.
+Topic in, digest out — as a Python package with separable, tested modules. This
+is where n8n's convenient boxes become code you wrote and can debug. **The most
+important phase in the roadmap.** Everything after it is easier or harder
+depending on how honestly this one is done.
 
-### The pipeline at this phase
+### The pipeline
 
 ```mermaid
 flowchart LR
@@ -208,545 +237,612 @@ flowchart LR
     C --> CH
     Q --> R
     VS --> R
-    RR --> GEN[llm client + prompts + parser<br/>summarise · score · extract claims]
-    GEN --> STO[store.py → SQLite]
-    GEN --> DIG[digest.py → Telegram]
-    GEN --> EVAL[evaluation/ metrics.py]
+    RR --> GEN[llm — client · prompts · parser<br/>summarise · score · extract claims]
+    GEN --> STO[store.py to SQLite]
+    GEN --> DIG[digest.py to Telegram]
+    GEN --> EVAL[evaluation — metrics.py]
 ```
-
-### Stack
-
-| Tool | Role |
-|---|---|
-| **Python + httpx** | Replaces every n8n HTTP node |
-| **Sentence Transformers** (local) | Embeddings + cross-encoder reranking — no embedding API |
-| **PyMuPDF** | Real PDF text extraction (two-column layouts, etc.) |
-| **Qdrant Python client** | Same vector DB, now driven from code |
-| **Anthropic / OpenAI SDK** | LLM calls, directly |
-| **APScheduler / cron** | Replaces the n8n schedule trigger |
-| **pytest** | The thing n8n never gave you |
 
 ### How we build it
 
-1. Scaffold `phase-02-rag/` with the module layout from [`docs/learning/02-rag.md`](docs/learning/02-rag.md).
-2. Port each n8n node to a function; write a test for each as you go.
-3. Implement **chunking properly** — compare fixed / sentence / recursive strategies.
-4. Implement retrieval you control — top-k, MMR, then add cross-encoder reranking.
-5. Build the **evaluation harness**: a 10–20 question set with expected papers; compute Recall@K, Precision@K, MRR.
-6. Run Phase 1 and Phase 2 on the same queries; compare metrics and cost.
+1. Port each n8n node to a function. Write its test as you go.
+2. Chunk **properly** — compare fixed, recursive and semantic on the same papers.
+3. Own retrieval — top-k, then MMR, then add a cross-encoder reranker.
+4. Build the evaluation harness: 10–20 research questions with known-good papers; compute Recall@K, Precision@K, MRR.
+5. Run phase 01 and 02 on the same queries. Compare quality **and** cost.
 
-### What changes from Phase 1
+### Delta
 
-| | |
+```diff
+# 02 against 01
+- n8n, and every visual node with it
+- n8n HTTP / AI / schedule nodes
++ Python package, src layout, tested modules
++ httpx · provider SDK · APScheduler
++ chunking strategy you chose and can defend
++ local embeddings — no embedding API, no per-token cost
++ cross-encoder reranking
++ an evaluation harness, and the first real numbers
+  unchanged: arXiv, LLM APIs, Qdrant and its data, Telegram digest
+```
+
+### Resources
+
+**Learn**
+
+| resource | why this one |
 |---|---|
-| 🔁 Swapped | n8n workflow → Python package · n8n HTTP/AI/schedule nodes → `httpx` / SDK / APScheduler · visual boxes → tested functions |
-| ➕ Added | Controlled chunking · local embeddings · reranking · a real evaluation harness · structured-output parsing you wrote |
-| ➖ Removed | n8n entirely |
+| [Introduction to Information Retrieval](https://nlp.stanford.edu/IR-book/) ch. 1–8 | Free. RAG is applied IR; skipping this means a retriever you can't debug |
+| [RAG From Scratch](https://github.com/langchain-ai/rag-from-scratch) | Each stage in isolation, concept-first |
+| [Chunking strategies](https://www.pinecone.io/learn/chunking-strategies/) | The standard reference on fixed vs recursive vs semantic |
+| [Evaluating chunking](https://research.trychroma.com/evaluating-chunking) (Chroma) | Measurements, not opinion — where the sane defaults come from |
+| [Sentence Transformers](https://www.sbert.net/) | Read *Training Overview* even if you never train: bi- vs cross-encoders |
+| [Cross-encoders](https://www.sbert.net/examples/applications/cross-encoder/README.html) | The two-stage retrieve-then-rerank pattern in one page |
+| [PDF parsing tools compared](https://arxiv.org/abs/2410.09871) | Measured, across document types. Read before choosing |
+| [PyMuPDF](https://pymupdf.readthedocs.io/) | Fast, no ML, best word-order preservation. The right default |
+| [ir_measures](https://ir-measur.es/) | Consistent metric definitions — removes a whole class of bug |
+| [uv](https://docs.astral.sh/uv/) · [Ruff](https://docs.astral.sh/ruff/) | Identical environments across two machines, zero style arguments |
 
-### What carries over unchanged
+**Teach** — chunk one paper three ways and compare what retrieval returns · implement Recall@K by hand before importing anything · [IR book](https://nlp.stanford.edu/IR-book/) ch. 8 on evaluation.
 
-The same sources (arXiv), the same LLM APIs, **the same Qdrant instance and data**, the same Telegram digest, the same overall pipeline shape. Only the glue changed.
-
-### You'll learn
-
-Every component of RAG and *why it exists* · why retrieval quality beats model quality · how chunking decisions ripple downstream · how to measure whether the system actually works.
-
-### Exit gate
-
-You can explain every component and every design choice, and you have **baseline evaluation numbers** to hold future versions against.
+**The lesson to extract:** retrieval quality dominates model quality. A better LLM cannot rescue the wrong chunks.
 
 ---
 
-## Phase 3 — Framework Integration (LangChain → LangGraph)
+# 03 · Framework integration
 
-> **Goal.** Re-express the pipeline with a framework — *after* you've felt the problems it solves — and add real stateful orchestration only if the workflow needs it.
+```
+STATUS ......... not started
+BUILDS ......... the pipeline re-expressed on LangChain, then LangGraph if warranted
+STACK .......... LangChain · LangGraph (conditional)
+REPLACES ....... hand-rolled pipeline glue
+SURVIVES ....... your ingestion and retrieval logic, Qdrant, the eval set
+GATE ........... matches or beats phase 02, and you can name what only an agent fixes
+```
 
 ### What we build
 
-The Phase 2 pipeline rebuilt on **LangChain** components (document loaders, text splitters, vector stores, retrievers, chains). Then, if the research flow genuinely needs branching, loops, retries, or human-approval pauses, we lift it into a **LangGraph** state graph.
+Phase 02 rebuilt on LangChain components — loaders, splitters, vector stores,
+retrievers, tools. Then, **only if** the flow genuinely needs branching, loops,
+retries and human-approval pauses, lifted into a LangGraph state graph.
 
-### The pipeline at this phase
+The purpose is not to adopt a framework. It is to be able to say precisely what
+the framework abstracts, having already written that code yourself.
+
+### The pipeline
 
 ```mermaid
 flowchart TD
-    Q[query] --> PLAN[Query planning chain]
-    PLAN --> RETR[Retriever<br/>LangChain vector store + reranker]
-    RETR --> GRADE{Results good enough?}
-    GRADE -- no --> REFORM[Reformulate query]
+    Q[query] --> PLAN[query planning chain]
+    PLAN --> RETR[retriever<br/>vector store + reranker]
+    RETR --> GRADE{results good enough?}
+    GRADE -- no --> REFORM[reformulate query]
     REFORM --> RETR
-    GRADE -- yes --> SYNTH[Synthesis chain<br/>summarise · compare · score]
-    SYNTH --> HITL{Store this knowledge?}
-    HITL -- approve --> STORE[(Knowledge store)]
+    GRADE -- yes --> SYNTH[synthesis chain<br/>summarise · compare · score]
+    SYNTH --> HITL{store this knowledge?}
+    HITL -- approve --> STORE[(knowledge store)]
     HITL -- reject --> DROP[discard]
-    SYNTH --> DIG[Digest]
+    SYNTH --> DIG[digest]
 ```
 
-### Stack
+### Delta
 
-| Added | Role |
+```diff
+# 03 against 02
+- bespoke orchestration glue the framework now covers
+- linear main.py
++ LangChain loaders, splitters, retrievers, tool interfaces
++ conditional routing and retry-on-poor-retrieval
++ a human-approval checkpoint with somewhere to pause
++ run checkpointing — resume instead of restart
+  unchanged: ingestion and retrieval logic, Qdrant data, eval set and baselines
+```
+
+### Resources
+
+| resource | why this one |
 |---|---|
-| **LangChain** | Loaders, splitters, retrievers, tool interfaces — standard components |
-| **LangGraph** | State, nodes, edges, conditional routing, checkpointing — *only if justified* |
+| [LangChain docs](https://python.langchain.com/docs/introduction/) | Read *Concepts*. Skim the how-tos — they date fast |
+| [LangGraph docs](https://langchain-ai.github.io/langgraph/) | State, nodes, edges, checkpointers — worth knowing even if unadopted |
+| [LangGraph human-in-the-loop](https://langchain-ai.github.io/langgraph/concepts/human_in_the_loop/) | Implements our approval layer directly. Read closely |
+| [LangChain Academy](https://academy.langchain.com/) | Free official LangGraph courses — the structured path |
+| [LangGraph multi-agent patterns](https://langchain-ai.github.io/langgraph/concepts/multi_agent/) | Read it in order to decide *against* it, with reasons |
+| [DeepLearning.AI short courses](https://www.deeplearning.ai/courses/) | ~90 min each, by the library authors, free to audit |
 
-### How we build it
-
-1. Replace hand-rolled loaders/splitters/retrievers with LangChain equivalents; keep your evaluation harness pointed at the output.
-2. Re-run the benchmark — the framework version must **match or beat** raw Python.
-3. List concretely what still feels awkward (state passed by hand, no retry logic, no place for human approval).
-4. If that list is real, model the flow as a LangGraph graph: nodes for plan / retrieve / grade / synthesise / approve, with a loop back on poor retrieval.
-
-### What changes from Phase 2
-
-| | |
-|---|---|
-| 🔁 Swapped | Custom pipeline glue → LangChain components · linear `main.py` → LangGraph state graph (if adopted) |
-| ➕ Added | Tool abstraction · conditional routing · retry-on-poor-retrieval · a human-approval checkpoint · run checkpointing |
-| ➖ Removed | Bespoke orchestration code that the framework now covers |
-
-### What carries over unchanged
-
-Your ingestion and retrieval *logic*, Qdrant and its data, the evaluation set and baseline numbers, every external source.
-
-### You'll learn
-
-What LangChain abstracts and what it doesn't · when a framework helps and when it's in the way · whether your workflow truly needs a stateful graph or if chains are enough.
-
-### Exit gate
-
-The framework version is measurably as good as Phase 2, **and** you can name specific limitations that only an agent (Phase 4) would fix.
+**The question to keep asking:** what is this abstracting, and could I have written it? If "easily", the abstraction costs more than it returns.
 
 ---
 
-## Phase 4 — Agent System
+# 04 · Agent system
 
-> **Goal.** Let the system *decide* what to do — which source, which tool, whether to dig deeper — instead of following a fixed script.
+```
+STATUS ......... not started
+BUILDS ......... a single agent with tools, and the state to run a research session
+STACK .......... LangGraph agent loop · typed tools · permission levels
+REPLACES ....... fixed step ordering
+SURVIVES ....... every tool is a function you already wrote
+GATE ........... measurably better quality OR efficiency than the fixed pipeline
+```
 
 ### What we build
 
-A **single agent with tools** (multi-agent is explicitly *not* the starting point). The agent plans a research question into sub-questions, chooses tools, tracks session state, and stops at human-approval points before writing knowledge. Every tool is a function you already wrote in Phases 2–3.
+An agent that plans a research question into sub-questions, chooses its own
+tools, tracks session state and budget, and stops at approval points before
+writing knowledge.
 
-### The pipeline at this phase
+**Explicitly a single agent.** Multi-agent is not the starting point and may
+never be the answer — it gets considered in this phase only if evaluation shows
+one agent cannot cope. Capabilities first, agent count last.
+
+### The pipeline
 
 ```mermaid
 flowchart TD
-    Q[research question] --> AG((Agent<br/>plan → act → observe → repeat))
-    AG <--> T1[search tool]
-    AG <--> T2[retrieve + rerank tool]
-    AG <--> T3[analyse / extract-claims tool]
-    AG <--> T4[critique tool]
-    AG <--> T5[knowledge-store tool]
-    AG --> STATE[(session state<br/>sub-questions · sources seen · budget)]
-    AG --> APP{Human approval}
-    APP -- yes --> KS[(Knowledge core)]
-    AG --> ANS[Answer + citations]
+    Q[research question] --> AG((agent<br/>plan · act · observe · repeat))
+    AG <--> T1[search]
+    AG <--> T2[retrieve and rerank]
+    AG <--> T3[analyse and extract claims]
+    AG <--> T4[critique]
+    AG <--> T5[store knowledge]
+    AG --> STATE[(session state<br/>sub-questions · sources seen · budget spent)]
+    AG --> APP{human approval}
+    APP -- granted --> KS[(knowledge core)]
+    AG --> ANS[answer with citations]
 ```
 
-### Stack
+### Delta
 
-| Added | Role |
+```diff
+# 04 against 03
+- hard-coded step ordering
++ planning — decompose a question before acting
++ tool selection, and the ability to measure whether it chose well
++ session state, cost budget, and a stop condition
++ approval gates on anything above read-and-suggest
++ retry with reformulation; never invent a source
+  unchanged: the tools ARE your phase 02–03 functions; Qdrant; the eval harness
+```
+
+### Resources
+
+**Learn**
+
+| resource | why this one |
 |---|---|
-| **LangGraph agent loop** | Plan / act / observe cycle with persistent state |
-| **Tool schema layer** | Your Phase 2–3 functions exposed as agent tools |
-| **Agent eval metrics** | Tool-selection accuracy, wasted calls, cost per session |
-| **Permission levels (L1–L6)** | What the agent may do vs what needs a human |
+| [Building Effective AI Agents](https://www.anthropic.com/engineering/building-effective-agents) | Read before writing agent code. Workflows vs agents, five patterns, simplicity argued properly |
+| [Writing effective tools for agents](https://www.anthropic.com/engineering/writing-tools-for-agents) | Tool descriptions *are* prompts. Most agent failures start here |
+| [ReAct](https://arxiv.org/abs/2210.03629) | Reason-and-act interleaving — the pattern under most agent loops |
+| [Reflexion](https://arxiv.org/abs/2303.11366) | Self-critique loops, directly relevant to our critique capability |
+| [Generative Agents](https://arxiv.org/abs/2304.03442) | Memory scored by recency, importance and relevance — feeds phase 06 |
+| [LLM-based autonomous agents: a survey](https://arxiv.org/abs/2308.11432) | A map of the field. Skim, don't read |
 
-### How we build it
-
-1. Wrap search / retrieve / analyse / critique / store as typed tools.
-2. Define the session state schema (from [`docs/agent-design.md`](docs/agent-design.md)).
-3. Give the agent a planning step and a stop condition (answer is grounded, or budget spent).
-4. Insert human-approval before any L3+ action (writing knowledge, modifying the repo).
-5. Add retry-with-reformulation on weak retrieval; forbid inventing sources.
-6. Benchmark: does the agent beat the fixed Phase 3 pipeline on **quality or efficiency**?
-
-### What changes from Phase 3
-
-| | |
-|---|---|
-| 🔁 Swapped | Fixed chain/graph → an agent that chooses its own path |
-| ➕ Added | Planning · tool selection · session state & budget · approval checkpoints · agent-specific evaluation |
-| ➖ Removed | Hard-coded step ordering |
-
-### What carries over unchanged
-
-The tools *are* your existing functions. Qdrant, retrieval, the evaluation harness, the sources — all intact. The agent orchestrates; it doesn't replace.
-
-### You'll learn
-
-Agent architectures (ReAct, plan-and-execute) · function/tool calling · how to evaluate a *decision* · how to constrain an agent without lobotomising it.
-
-### Exit gate
-
-The agent **demonstrably** improves research quality or efficiency over the fixed pipeline — measured, not felt. (Multi-agent is considered only if evaluation here shows a single agent can't cope.)
+**Teach** — [HF Agents Course](https://huggingface.co/learn/agents-course), free with certificate · [smolagents](https://github.com/huggingface/smolagents), an agent loop small enough to read in an afternoon.
 
 ---
 
-## Phase 5 — Persistent Second Brain
+# 05 · Persistent second brain
 
-> **Goal.** Turn "store a summary" into "extract structured, sourced, trust-graded knowledge that connects to everything already known."
+```
+STATUS ......... not started
+BUILDS ......... the knowledge core — structured, sourced, trust-graded, temporal
+STACK .......... SQLite/Postgres · Qdrant · Obsidian vault · GROBID
+REPLACES ....... storing summaries as blobs
+SURVIVES ....... the agent, retrieval, sources, the eval harness
+GATE ........... 50+ papers processed; every claim answers "where did this come from?"
+```
 
 ### What we build
 
-The **knowledge core**: a three-layer store plus the extraction pipeline that feeds it, plus a model of *your* knowledge.
+The hardest part of the project. "Store a summary" becomes **extract structured
+claims, attach provenance, assign a trust level, connect to what's already
+known** — across three complementary stores, plus a model of what *you* know.
+
+### The pipeline
 
 ```mermaid
 flowchart LR
-    IN[analysed paper] --> EXT[Extraction pipeline<br/>claims · methods · results · entities]
-    EXT --> PROV[Attach provenance<br/>source · section · date · confidence]
-    PROV --> TRUST[Trust level<br/>unverified → AI → cross-checked → human]
-    subgraph CORE[Knowledge core]
-      VDB[(Vector DB<br/>semantic search)]
-      SDB[(Structured DB<br/>provenance · relationships · experiments)]
+    IN[analysed paper] --> EXT[extraction<br/>claims · methods · results · entities]
+    EXT --> PROV[provenance<br/>source · section · date · confidence]
+    PROV --> TRUST[trust level<br/>unverified to AI to cross-checked to human]
+    subgraph CORE[knowledge core]
+      VDB[(vector DB<br/>semantic search)]
+      SDB[(structured DB<br/>provenance · relations · experiments)]
       VAULT[(Obsidian vault<br/>human-readable, wikilinked)]
     end
     TRUST --> VDB
     TRUST --> SDB
     TRUST --> VAULT
-    SDB --> PKM[Personal knowledge model<br/>what you know · are learning · are missing]
+    SDB --> PKM[personal knowledge model<br/>what you know · are learning · are missing]
 ```
 
-### Stack
+### Delta
 
-| Added | Role |
+```diff
+# 05 against 04
+- the flat summaries table
+- "the AI said so" as a sufficient basis for storage
++ structured claim extraction with span-level provenance
++ a trust pipeline — AI-extracted is not human-verified
++ temporal knowledge — claims get supported, challenged, revised, superseded
++ three-layer store and the sync pipeline that keeps them consistent
++ Obsidian vault, generated as plain Markdown plus YAML frontmatter
++ a model of the user, not only of the literature
+  unchanged: agent, retrieval, Qdrant (now one layer of three), sources
+```
+
+### Resources
+
+| resource | why this one |
 |---|---|
-| **Structured DB** (SQLite → Postgres) | Provenance, relationships, temporal knowledge, experiments |
-| **Obsidian vault + writer** | Human-readable knowledge graph; auto-generated wikilinked notes |
-| **Sync pipeline** | note → embed → upsert to vector DB → update structured DB |
-| **Knowledge schema** | `[FACT]/[CLAIM]/[HYPOTHESIS]/…`, trust levels, temporal links |
+| [Knowledge Graphs](https://arxiv.org/abs/2003.02320) (Hogan et al.) | The definitive survey. Identity, context and provenance chapters are our exact problem |
+| [W3C PROV-O](https://www.w3.org/TR/prov-o/) | How to separate entity, activity and agent. Adopt the thinking, not necessarily the ontology |
+| [SciERC](https://arxiv.org/abs/1808.09602) | A concrete entity/relation schema for scientific text — a starting ontology |
+| [Enabling LLMs to generate text with citations](https://arxiv.org/abs/2305.14627) | Benchmark and metrics for citation quality, directly reusable |
+| [FActScore](https://arxiv.org/abs/2305.14251) | Decompose into atomic facts, verify each. The right granularity for claims |
+| [CiteCheck](https://arxiv.org/abs/2502.10881) | Does the cited source actually support the claim? |
+| [GROBID](https://github.com/kermitt2/grobid) | Purpose-built academic PDF to structured XML — best for references and sections |
+| [Obsidian Local REST API](https://github.com/coddingtonbear/obsidian-local-rest-api) | Our likely vault integration point — read, write, patch by heading |
+| [How to Take Smart Notes](https://takesmartnotes.com/) | Our schema is a machine-readable Zettelkasten. Atomicity is load-bearing |
+| [Andy Matuschak's notes](https://notes.andymatuschak.org/) | A working evergreen-note system, published. The best existing demonstration |
+| [LightRAG](https://github.com/HKUDS/LightRAG) · [GraphRAG](https://arxiv.org/abs/2404.16130) | Read both before any graph decision. Cost difference is enormous |
 
-### How we build it
-
-1. Build the extraction pipeline: analysed doc → structured claims with provenance.
-2. Stand up the structured DB from the schema in [`docs/knowledge-model.md`](docs/knowledge-model.md).
-3. Write the Obsidian note templates and the writer; wire the sync pipeline.
-4. Add temporal handling — a claim can be *supported / challenged / revised* over time.
-5. Start the personal knowledge model: seed what you know, let the system update it.
-6. Process 50+ papers; check every claim traces back to a source.
-
-### What changes from Phase 4
-
-| | |
-|---|---|
-| 🔁 Swapped | "Save a summary blob" → extract structured knowledge with provenance & trust |
-| ➕ Added | Three-layer store · Obsidian vault + sync · temporal knowledge · personal knowledge model · knowledge-graph links |
-| ➖ Removed | The flat summaries table |
-
-### What carries over unchanged
-
-The agent and its tools, retrieval, Qdrant (now one layer of three), the sources, the evaluation harness (now also scoring knowledge quality).
-
-### You'll learn
-
-Knowledge representation that supports reasoning · provenance & trust in AI-extracted data · "searchable documents" vs "structured knowledge" · keeping three stores in sync.
-
-### Exit gate
-
-A working second brain: 50+ papers processed, every claim sourced, connections visible in Obsidian, and the system can answer *"where did this come from?"*
+**Hard rule:** every stored claim resolves to a real DOI or arXiv ID **and** a verifiable span — verified against the source API, not against the model's assertion.
 
 ---
 
-## Phase 6 — Proactive Recommendations
+# 06 · Proactive recommendations
 
-> **Goal.** Flip the system from reactive to proactive — it monitors the landscape and brings you what's worth your limited attention.
+```
+STATUS ......... not started
+BUILDS ......... the loop that makes it come to you
+STACK .......... scheduler · scoring model · feedback store · notifier
+REPLACES ....... waiting to be asked
+SURVIVES ....... the knowledge core, the agent, the digest channel
+GATE ........... surfaces what you'd have missed, without drowning you
+```
 
 ### What we build
 
-A scheduled discovery loop that scores new work against your knowledge model and decides whether to notify you now, save it for a digest, or stay quiet.
+A scheduled discovery loop that scores new work against your knowledge model,
+then decides whether to interrupt you now, hold it for a digest, or stay quiet.
+**Knowing when not to notify is the feature.**
+
+### The pipeline
 
 ```mermaid
 flowchart TD
-    CRON[Scheduled scan<br/>tracked topics + feeds] --> NEW[New candidates]
-    NEW --> SCORE[Score vs your model<br/>relevance · novelty · gap-fit · recency − duplication]
-    SCORE --> DECIDE{Threshold}
-    DECIDE -- high --> NOW[Notify now]
-    DECIDE -- medium --> WEEK[Weekly digest]
-    DECIDE -- low --> QUIET[Save silently]
-    NOW --> LABEL[Tag — New · Connection · Idea · Deep-dive · Remember · Related]
-    LABEL --> FB[Capture feedback<br/>❤ / 👍 / 😐 / 👎 / read / saved]
-    FB --> PREF[Update preference model]
+    CRON[scheduled scan<br/>tracked topics and feeds] --> NEW[candidates]
+    NEW --> SCORE[score against your model<br/>relevance · novelty · gap-fit · recency − duplication]
+    SCORE --> DECIDE{threshold}
+    DECIDE -- high --> NOW[notify now]
+    DECIDE -- medium --> WEEK[weekly digest]
+    DECIDE -- low --> QUIET[save silently]
+    NOW --> LABEL[label — new · connection · idea · deep-dive · remember · related]
+    LABEL --> FB[capture reaction]
+    FB --> PREF[update preference model]
     PREF --> SCORE
 ```
 
-### Stack
+### Delta
 
-| Added | Role |
+```diff
+# 06 against 05
+- you ask, it answers
++ it watches, and decides whether you need to know
++ a scoring function with every weight exposed and tunable
++ feedback capture, and preference learning from your reactions
++ an exploration mix — 70 core / 20 adjacent / 10 wildcard
++ knowledge-gap detection from recurring unstored concepts
++ an attention budget, and the discipline to stay quiet
+  unchanged: knowledge core, agent, retrieval, delivery channel
+```
+
+### Resources
+
+| resource | why this one |
 |---|---|
-| **Scheduler + source monitors** | RSS, arXiv listings, Semantic Scholar alerts |
-| **Scoring model** | Weighted score over your knowledge graph + interests |
-| **Feedback store + preference learner** | Turns your reactions into better ranking |
-| **Notifier** | Telegram / email / Obsidian daily note |
+| [Recommender Systems: The Textbook](https://link.springer.com/book/10.1007/978-3-319-29659-3) (Aggarwal) | Content-based filtering and evaluation chapters are the ones that apply to us |
+| [Beyond accuracy](https://dl.acm.org/doi/10.1145/2043932.2043955) | Novelty, diversity, serendipity — exactly what we care about over raw accuracy |
+| [Exploration in recommender systems](https://arxiv.org/abs/2109.03858) | Why pure exploitation degrades long-term usefulness |
+| [Multi-armed and contextual bandits survey](https://arxiv.org/abs/1904.10040) | Our 70/20/10 mix is a bandit problem wearing a disguise |
+| [Generative Agents](https://arxiv.org/abs/2304.03442) | Recency × importance × relevance scoring, borrowed almost directly |
 
-### How we build it
-
-1. Define tracked topics and feeds; schedule the scan.
-2. Implement the scoring function; expose every weight so it's tunable.
-3. Build the notification types and the *don't-notify* rules (attention budget).
-4. Capture feedback on every recommendation; feed it back into the score.
-5. Add the 70/20/10 exploration mix (core / adjacent / wildcard).
-6. Add knowledge-gap detection: recurring concepts you've never stored.
-
-### What changes from Phase 5
-
-| | |
-|---|---|
-| 🔁 Swapped | You ask → it answers  ⟶  it watches → it tells you |
-| ➕ Added | Scheduled monitoring · scoring model · feedback loop & preference learning · exploration mix · gap detection |
-| ➖ Removed | Nothing — this is a new loop on top of the core |
-
-### What carries over unchanged
-
-The knowledge core, the agent, retrieval, the digest channel, the sources.
-
-### You'll learn
-
-Content-based ranking · feedback loops & preference learning · notification design & attention management · exploration vs exploitation.
-
-### Exit gate
-
-The system surfaces things you'd have missed **without** drowning you in notifications, and it measurably learns from your feedback.
+**Our twist:** one user, no collaborative signal. This is pure content-based ranking against a personal knowledge model — so the cold-start and diversity literature matters far more than matrix factorisation.
 
 ---
 
-## Phase 7 — Build Integration
+# 07 · Build integration
 
-> **Goal.** Close the loop — accumulated knowledge becomes a project spec handed to a coding environment, and results come back as new knowledge.
+```
+STATUS ......... not started
+BUILDS ......... the bridge from knowledge to running code
+STACK .......... context assembler · spec generator · coding agent
+REPLACES ....... knowledge that is browsable but inert
+SURVIVES ....... the entire core — this phase consumes it
+GATE ........... generated specs cite real stored knowledge, and the context demonstrably helps
+```
 
 ### What we build
 
-A spec generator + context assembler that connects the second brain to a coding agent (Claude Code / IDE). The brain is the **context provider**, not the code host.
+The loop closes. Accumulated knowledge becomes a project specification handed to
+a coding environment; results, decisions and rejected approaches come back as
+new knowledge. The brain is the **context provider**, never the code host.
 
 ```mermaid
 flowchart LR
-    IDEA[idea<br/>from research · recommendation · you] --> CTX[Assemble context<br/>relevant knowledge · papers · past experiments · decisions]
-    CTX --> SPEC[Generate project spec<br/>problem · architecture · tech choices w/ provenance · eval plan]
-    SPEC --> CODE[Coding environment<br/>Claude Code / IDE agent]
-    CODE --> EXP[Build and experiment]
-    EXP --> RES[Results · decisions · rejected approaches]
-    RES --> KC[(Knowledge core)]
+    IDEA[idea<br/>from research · recommendation · you] --> CTX[assemble context<br/>knowledge · papers · past experiments · decisions]
+    CTX --> SPEC[project spec<br/>problem · architecture · choices with provenance · eval plan]
+    SPEC --> CODE[coding environment]
+    CODE --> EXP[build and experiment]
+    EXP --> RES[results · decisions · what was rejected and why]
+    RES --> KC[(knowledge core)]
 ```
 
-### What changes from Phase 6
+### Delta
 
-| | |
+```diff
+# 07 against 06
+- knowledge you can read but not act on
++ context assembly for code generation
++ spec generation grounded in stored evidence, with citations
++ experiments and results captured as first-class knowledge
++ six months later, "why didn't we use X?" has an answer
+  unchanged: everything. this phase consumes the core, it does not alter it
+```
+
+### Resources
+
+| resource | why this one |
 |---|---|
-| 🔁 Swapped | Knowledge is browsable → knowledge is *actionable* as specs |
-| ➕ Added | Context assembler · spec generator · experiment/result capture back into the core |
-| ➖ Removed | Nothing |
-
-### What carries over unchanged
-
-The entire core, the agent, recommendations. This phase *consumes* them.
-
-### You'll learn
-
-Context assembly & retrieval for code generation · grounding technical decisions in stored evidence · treating experiments as first-class knowledge.
-
-### Exit gate
-
-The context handed to the coding environment measurably helps, and generated specs cite real stored knowledge with provenance.
+| [Architecture Patterns with Python](https://www.cosmicpython.com/) | Free. The service-layer shape a spec generator wants |
+| [PapersWithCode](https://paperswithcode.com/) | Links papers to implementations — feeds this loop directly |
+| [ADR GitHub organisation](https://adr.github.io/) | Decision records are how experiments become durable knowledge |
+| [Anthropic tool use](https://docs.anthropic.com/en/docs/agents-and-tools/tool-use/overview) | Schema-constrained generation for spec structure |
 
 ---
 
-## Phase 8 — Evaluation & Optimization
+# 08 · Evaluation and optimisation
 
-> **Goal.** Make quality a number. Every subsystem gets a benchmark and an A/B harness.
-
-### What we build
-
-The formal evaluation suite. Evaluation has run since Phase 2 as gates; here it becomes a system: datasets, regression tests, dashboards, cost/latency tracking.
+```
+STATUS ......... practised from phase 02, systematised here
+BUILDS ......... a standing benchmark suite across every subsystem
+STACK .......... RAGAS · DeepEval · promptfoo · ir_measures
+REPLACES ....... ad-hoc phase gates
+SURVIVES ....... every subsystem — this measures, it does not modify
+GATE ........... any change can be stated as "moved metric X by Y on dataset Z"
+```
 
 ```mermaid
 flowchart TD
-    SUITE[Evaluation suite] --> RQ[Retrieval<br/>Recall@K · Precision@K · MRR · nDCG]
-    SUITE --> AQ[Answers<br/>faithfulness · citation correctness · completeness]
-    SUITE --> AG[Agent<br/>tool accuracy · wasted calls · cost · latency]
-    SUITE --> RC[Recommendations<br/>precision · novelty · gap-detection]
-    SUITE --> KQ[Knowledge<br/>provenance completeness · temporal accuracy]
-    RQ --> AB[A/B harness<br/>version N vs N−1]
+    SUITE[benchmark suite] --> RQ[retrieval<br/>Recall@K · Precision@K · MRR · nDCG]
+    SUITE --> AQ[answers<br/>faithfulness · citation correctness · completeness]
+    SUITE --> AGT[agent<br/>tool accuracy · wasted calls · cost · latency]
+    SUITE --> RC[recommendations<br/>precision · novelty · gap detection]
+    SUITE --> KQ[knowledge<br/>provenance completeness · temporal accuracy]
+    RQ --> AB[A/B harness<br/>version N against N−1]
     AQ --> AB
-    AG --> AB
+    AGT --> AB
     RC --> AB
     KQ --> AB
 ```
 
-### What changes from Phase 7
+### Delta
 
-| | |
+```diff
+# 08 against 07
+- "it feels better" as an argument
++ versioned evaluation datasets
++ regression tests — quality can no longer silently degrade
++ an A/B harness for architecture decisions
++ cost and latency tracked per operation
+  unchanged: every subsystem. this phase measures them, it changes none of them
+```
+
+### Resources
+
+| resource | why this one |
 |---|---|
-| 🔁 Swapped | Ad-hoc phase gates → a standing benchmark suite |
-| ➕ Added | Versioned eval datasets · regression tests · A/B testing · cost/latency dashboards |
-| ➖ Removed | "It feels better" as an argument |
+| [RAGAS](https://docs.ragas.io/) · [paper](https://arxiv.org/abs/2309.15217) | Reference-free RAG metrics — faithfulness, context precision and recall |
+| [DeepEval](https://deepeval.com/) | Pytest-style, broadest metric library, component-level tracing |
+| [promptfoo](https://www.promptfoo.dev/) | Config-driven comparison — the lightest way to start A/B testing |
+| [trec_eval](https://github.com/usnistgov/trec_eval) | The reference implementation. Sanity-check your own metrics against it |
+| [BEIR](https://github.com/beir-cellar/beir) · [paper](https://arxiv.org/abs/2104.08663) | How badly retrievers generalise. Motivates building your own set |
+| [Evaluating AI systems](https://www.anthropic.com/engineering/evaluating-ai-systems) | Practical guidance on evals that mean something |
+| [Survey of hallucination in LLMs](https://arxiv.org/abs/2311.05232) | Know which failure modes your system can actually produce |
 
-### What carries over unchanged
-
-Every subsystem — this phase measures them, changes none of their logic.
-
-### You'll learn
-
-Evaluation methodology for retrieval, generation, agents, and recommenders · building benchmark datasets · A/B testing for architecture decisions.
-
-### Exit gate
-
-Any future change can be stated as *"moved metric X by Y on dataset Z."*
+**Do this early:** hand-build 10–20 questions with known-good papers *before* automating anything. A small honest eval set beats a large generated one.
 
 ---
 
-## Phase 9 — Fine-tuning Research (LoRA / QLoRA)
+# 09 · Fine-tuning research
 
-> **Goal.** Only if Phase 8 isolated a *specific* failure mode with 500+ examples: fine-tune a small local model for that one job.
-
-### What we build
-
-A LoRA/QLoRA adapter on a 7–8B base (Mistral 7B / Llama 3.1 8B) targeting the proven weak spot — e.g. structured claim extraction — plus an honest comparison.
+```
+STATUS ......... conditional — only if phase 08 proves a specific failure mode
+BUILDS ......... one LoRA/QLoRA adapter for one proven weak spot
+STACK .......... PEFT · TRL · Unsloth or Axolotl · Mistral 7B / Llama 3.1 8B class
+REPLACES ....... prompt-only calls, for that single task
+SURVIVES ....... RAG, the agent, the core — fine-tuning augments, never replaces
+GATE ........... beats base-plus-prompting on held-out data, or it doesn't ship
+```
 
 ```mermaid
 flowchart LR
-    FAIL[Phase 8 failure mode] --> DATA[Curate training pairs<br/>from your vault]
+    FAIL[a failure mode phase 08 isolated] --> DATA[curate training pairs<br/>from your own vault]
     DATA --> TUNE[LoRA / QLoRA fine-tune]
-    TUNE --> CMP{Compare on held-out set}
+    TUNE --> CMP{compare on held-out data}
     CMP --> B1[base + prompting]
     CMP --> B2[RAG + prompting]
     CMP --> B3[RAG + LoRA]
     CMP --> B4[RAG + QLoRA]
 ```
 
-### What changes from Phase 8
+### Delta
 
-| | |
+```diff
+# 09 against 08
+- prompt-only inference for one specific, measured weak spot
++ a curated training set drawn from your accumulated knowledge
++ a LoRA/QLoRA adapter, and an honest four-way comparison
++ the option to run that task locally, without API cost
+  unchanged: everything else. this is one model call swapped, nothing more
+```
+
+### Resources
+
+| resource | why this one |
 |---|---|
-| 🔁 Swapped | Prompt-only calls for *one task* → a fine-tuned adapter for that task |
-| ➕ Added | Training-data curation · PEFT training runs · base-vs-tuned comparison |
-| ➖ Removed | Nothing — fine-tuning augments; RAG, agent, core all stay |
+| [LoRA](https://arxiv.org/abs/2106.09685) | The original. Short and readable |
+| [QLoRA](https://arxiv.org/abs/2305.14314) | Why a 7B fine-tune fits on consumer hardware |
+| [Hugging Face PEFT](https://huggingface.co/docs/peft) | The library — LoRA, DoRA and friends |
+| [TRL](https://huggingface.co/docs/trl) | SFT and preference trainers in one place |
+| [Unsloth](https://github.com/unslothai/unsloth) | Faster and leaner on one consumer GPU; free notebooks |
+| [Axolotl](https://github.com/axolotl-ai-cloud/axolotl) | YAML-driven, reproducible runs — which is what an experiment needs |
+| [Practical tips for fine-tuning](https://magazine.sebastianraschka.com/p/practical-tips-for-finetuning-llms) | Honest, experiment-backed guidance on rank, alpha, learning rate |
 
-### What carries over unchanged
-
-The full system. This is a targeted swap of one model call, nothing more.
-
-### You'll learn
-
-LoRA / QLoRA mechanics · dataset construction from real usage · catastrophic forgetting · when fine-tuning is and isn't worth it.
-
-### Exit gate
-
-The tuned model **beats** base + prompting on that failure mode, on held-out data. If it doesn't, we don't ship it.
+**Why this phase is last:** roughly 500 clean examples beat 5,000 noisy ones — and the vault *is* the dataset. It cannot exist before phase 05 has run for a while.
 
 ---
 
-## Phase 10 — Production
+# 10 · Production
 
-> **Goal.** Turn the local system into a deployed, monitored service others can use.
-
-### What we build
-
-A **FastAPI** service wrapping the core, with auth, background workers, observability, cost tracking, and a deployment pipeline.
+```
+STATUS ......... not started
+BUILDS ......... a deployed, observable, multi-user service
+STACK .......... FastAPI · ARQ + Redis · OpenTelemetry · Docker · CI/CD
+REPLACES ....... "runs on my machine"
+SURVIVES ....... all research, knowledge, recommendation and build logic
+GATE ........... someone who isn't you can use it, and you can see what it costs
+```
 
 ```mermaid
 flowchart TD
-    C[clients<br/>Obsidian · web · CLI] --> API[FastAPI<br/>auth · rate limit]
-    API --> CORE[(Knowledge core + agent)]
-    API --> WK[Background workers<br/>scans · ingestion · digests]
-    CORE --> OBS[Observability<br/>traces · metrics · cost per request]
+    C[clients<br/>Obsidian · web · CLI] --> API[FastAPI<br/>auth · rate limiting]
+    API --> CORE[(knowledge core and agent)]
+    API --> WK[background workers<br/>scans · ingestion · digests]
+    CORE --> OBS[observability<br/>traces · metrics · cost per request]
     WK --> OBS
-    OBS --> CI[CI/CD → deploy]
+    OBS --> CI[CI/CD to deploy]
 ```
 
-### What changes from Phase 9
+### Delta
 
-| | |
+```diff
+# 10 against 09
+- local scripts and cron
+- a system only its authors can run
++ FastAPI service with auth and rate limiting
++ a real job queue — retries, dead-letter, survives process death
++ full tracing to OpenTelemetry GenAI conventions
++ cost tracking per request, CI/CD, deployment
+  unchanged: all research, knowledge, recommendation and build logic
+```
+
+### Resources
+
+| resource | why this one |
 |---|---|
-| 🔁 Swapped | Local scripts & cron → API service + worker queue |
-| ➕ Added | Auth · multi-user · full tracing (OpenTelemetry) · cost tracking · CI/CD · deployment |
-| ➖ Removed | "Runs on my machine" |
+| [FastAPI docs](https://fastapi.tiangolo.com/) | Read *Bigger Applications* and *Dependencies* before structuring anything |
+| [ARQ](https://arq-docs.helpmanual.io/) | Async-native Redis queue — the natural fit for async FastAPI |
+| [OpenTelemetry GenAI conventions](https://opentelemetry.io/docs/specs/semconv/gen-ai/) | The vendor-neutral LLM span standard. Instrument to this and stay portable |
+| [Langfuse](https://langfuse.com/docs) | Open source, self-hostable, OTel-compatible — fits our free-and-local rule |
+| [Arize Phoenix](https://github.com/Arize-ai/phoenix) | OTel-native, strong RAG debugging views, runs locally |
+| [The Twelve-Factor App](https://12factor.net/) | Old and still correct |
 
-### What carries over unchanged
+**Retrofit tracing early.** "Why did it choose that paper, what did it cost, where did the thirty seconds go" is unanswerable after the fact.
 
-All research / knowledge / recommendation / build logic. It's now behind an API.
+---
+---
 
-### You'll learn
+## Principles
 
-API design · background job processing · observability in production · deployment & CI/CD · multi-tenant concerns.
+These hold across every phase. Violating one is an [ADR](docs/decisions/), not a commit.
 
-### Exit gate
-
-Someone who isn't you can use it, and you can see (and afford) exactly what it costs per request.
+```
+01  knowledge is not documents        documents are evidence; we reason over what we extract
+02  every claim carries provenance    source, section, confidence, date, verification state
+03  AI-extracted is not verified      unverified → AI → cross-checked → human → trusted
+04  the system models you             what you know, are learning, believe, have rejected
+05  and models your gaps              what you probably don't know yet, and should
+06  attention over volume             it must know when NOT to interrupt
+07  knowledge changes                 claims get supported, challenged, revised, superseded
+08  experiments become knowledge      including the dead ends, and why they died
+09  agents have bounded authority     read · suggest · create · modify · run · deploy
+10  everything important is measured  not felt
+11  the core is platform-independent  Obsidian is one interface, never the brain
+12  architecture before tools         design the data and the flow; pick the framework second
+13  simplest thing that works         no multi-agent, no graph DB, no fine-tune without evidence
+```
 
 ---
 
-## Core principles (they govern every phase)
-
-1. **Knowledge ≠ documents.** Documents are evidence; the system reasons over extracted, structured knowledge.
-2. **Every important claim has provenance** — source, section, confidence, date, verification status.
-3. **AI knowledge ≠ human-verified knowledge.** Trust pipeline: Unverified → AI Extracted → Cross-checked → Human Verified → Trusted.
-4. **The system models *your* knowledge** — and your gaps.
-5. **Recommendations optimise attention, not volume.** It knows when *not* to interrupt.
-6. **Knowledge changes over time** — claims get supported, challenged, revised, superseded.
-7. **Projects and experiments become knowledge** — decisions and dead ends included.
-8. **Agents have controlled permissions** — read / suggest / create / modify / run / deploy, with human approval for the risky end.
-9. **Everything important is evaluatable** — measured, not felt.
-10. **The core knowledge layer is platform-independent** — Obsidian is one interface, not the brain.
-11. **Architecture before tools** — design the data and the flow first, pick the framework second.
-12. **Simplest thing that meets the demonstrated requirement** — no multi-agent, no fine-tuning, no graph DB until evaluation demands it.
-
----
-
-## Repository structure
+## Layout
 
 ```
 personal-research-intelligence/
-├── README.md                     ← you are here
-├── docker-compose.yml            Qdrant + n8n for local dev
+├── README.md ....................... this file
+├── docker-compose.yml .............. Qdrant + n8n, local dev
 ├── docs/
-│   ├── master-blueprint.md       ★ canonical design (start here)
-│   ├── vision.md                 the problem & the goal
-│   ├── architecture.md           system diagrams, storage, model router
-│   ├── knowledge-model.md        knowledge representation, provenance, trust
-│   ├── agent-design.md           capabilities, tools, permissions
-│   ├── evaluation.md             what & how to measure
-│   ├── roadmap.md                phase gates & tool map
-│   ├── collaboration.md          how we work as a team (shared vs local)
-│   ├── decisions/                Architecture Decision Records
-│   └── learning/                 concept guide per phase
-├── phase-01-n8n/ … phase-06-finetuning/   phase workspaces (to be realigned to the 10 phases)
-├── scripts/                      setup.sh + seed/reset utilities
-├── experiments/                  standalone experiments
+│   ├── master-blueprint.md ......... canonical design — start here
+│   ├── resources.md ................ the full study library, 27 sections
+│   ├── vision.md ................... the problem, and who it's for
+│   ├── architecture.md ............. diagrams, storage, model routing
+│   ├── knowledge-model.md .......... representation, provenance, trust, time
+│   ├── agent-design.md ............. capabilities, tools, permissions
+│   ├── evaluation.md ............... what to measure and how
+│   ├── roadmap.md .................. phase gates and tool map
+│   ├── collaboration.md ............ working as a team; shared vs local
+│   ├── decisions/ .................. Architecture Decision Records
+│   └── learning/ ................... concept guide per phase
+├── phase-01-n8n/ ... phase-06-finetuning/ ..... phase workspaces
+├── scripts/ ........................ setup.sh, seed and reset utilities
+├── experiments/ .................... standalone experiments
 └── tests/
 ```
+
+> Phase directories currently cover a subset of the ten phases and will be
+> realigned — see [master-blueprint §18.3](docs/master-blueprint.md).
 
 ---
 
 ## Cost
 
-Designed to be **free-to-near-free** through Phase 9.
+Free or near-free through phase 09. Money enters at exactly one place, and the
+model router is what keeps it there.
 
-| Component | Strategy | Cost |
+| component | approach | cost |
 |---|---|---|
-| GitHub (private repo + collaborator) | — | 🟢 $0 |
-| n8n, Qdrant, Docker, Obsidian, SQLite | Self-hosted / local | 🟢 $0 |
-| Embeddings & reranking | Sentence Transformers, local | 🟢 $0 |
-| Lightweight LLM tasks | Ollama, local (small models only) | 🟢 $0 |
-| Reasoning LLM calls | Model router — cheap model default, strong model only when needed | 🟡 $0–10/mo |
-| Cloud hosting | Phase 10 only | 🔴 monitor |
+| GitHub — private repo, collaborators | — | $0 |
+| n8n · Qdrant · Docker · Obsidian · SQLite | self-hosted, local | $0 |
+| embeddings and reranking | Sentence Transformers, local | $0 |
+| lightweight LLM work | Ollama, small quantized models | $0 |
+| research source APIs | arXiv · OpenAlex · Semantic Scholar · Crossref | $0 |
+| reasoning LLM calls | routed — cheap tier default, strong tier on demand | $0–10/mo |
+| cloud hosting | phase 10 only | monitor |
 
 ---
 
-## Working on this together
+## Working together
 
-`main` always works. Split work **by capability, not by file**. Branch per feature, merge via PR.
-What's shared through git vs kept local (n8n exports, vault, secrets, vector data) → **[docs/collaboration.md](docs/collaboration.md)**.
+`main` always works. Split by **capability, not by file**. Branch per feature,
+merge by PR. What travels through git and what stays local — n8n exports, the
+vault, secrets, vector data — is set out in
+**[docs/collaboration.md](docs/collaboration.md)**.
 
 ```bash
 git clone https://github.com/trevorblue/personal-research-intelligence
 cd personal-research-intelligence
 cp .env.example .env        # add keys
-bash scripts/setup.sh       # venv + Qdrant + n8n
+bash scripts/setup.sh       # env + Qdrant + n8n
 ```
+
+**Teaching order matters.** Never introduce a tool before the problem it solves
+has been felt: n8n before Python so orchestration is visible; raw Python before
+LangChain so the abstraction means something; a fixed pipeline before an agent so
+autonomy has a baseline to beat. A suggested ten-week track is in
+[resources.md §27](docs/resources.md).
 
 ---
 
-<div align="center">
-
-**License:** MIT — see [LICENSE](LICENSE)  ·  **Design:** [docs/master-blueprint.md](docs/master-blueprint.md)
-
-*Built progressively, on purpose.*
-
-</div>
+```
+MIT · docs/master-blueprint.md for the full design
+```
