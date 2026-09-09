@@ -1,47 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" width="1200" height="330" role="img" aria-label="Personal Research Intelligence">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 262" width="1000" height="262" role="img" aria-label="Personal Research Intelligence">
 <title>Personal Research Intelligence</title>
-
-<rect width="1200" height="330" fill="#0D1117"/>
-<rect x="0" y="0" width="5" height="330" fill="#FB923C"/>
-<text x="64" y="104" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="43" font-weight="640" letter-spacing="5.6" fill="#E9EEF4">PERSONAL RESEARCH INTELLIGENCE</text>
-<text x="66" y="142" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" fill="#9BA6B2">A research second brain, built ten times over.</text>
-<line x1="64" y1="184" x2="1136" y2="184" stroke="#E9EEF4" stroke-opacity="0.14" stroke-width="1"/>
-<text x="64" y="214" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" letter-spacing="2.4" fill="#6E7781">ROADMAP</text>
-<rect x="64" y="228" width="88" height="7" rx="3.5" fill="#FB923C"/>
-<text x="108.0" y="256" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#FB923C">00</text>
-<text x="108.0" y="272" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="8.5" letter-spacing="0.3" fill="#6E7781">architecture</text>
-<rect x="162" y="228" width="88" height="7" rx="3.5" fill="#E9EEF4" fill-opacity="0.13"/>
-<text x="206.0" y="256" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#6E7781">01</text>
-<text x="206.0" y="272" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="8.5" letter-spacing="0.3" fill="#6E7781" fill-opacity="0.75">n8n</text>
-<rect x="260" y="228" width="88" height="7" rx="3.5" fill="#E9EEF4" fill-opacity="0.13"/>
-<text x="304.0" y="256" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#6E7781">02</text>
-<text x="304.0" y="272" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="8.5" letter-spacing="0.3" fill="#6E7781" fill-opacity="0.75">python rag</text>
-<rect x="358" y="228" width="88" height="7" rx="3.5" fill="#E9EEF4" fill-opacity="0.13"/>
-<text x="402.0" y="256" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#6E7781">03</text>
-<text x="402.0" y="272" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="8.5" letter-spacing="0.3" fill="#6E7781" fill-opacity="0.75">framework</text>
-<rect x="456" y="228" width="88" height="7" rx="3.5" fill="#E9EEF4" fill-opacity="0.13"/>
-<text x="500.0" y="256" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#6E7781">04</text>
-<text x="500.0" y="272" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="8.5" letter-spacing="0.3" fill="#6E7781" fill-opacity="0.75">agent</text>
-<rect x="554" y="228" width="88" height="7" rx="3.5" fill="#E9EEF4" fill-opacity="0.13"/>
-<text x="598.0" y="256" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#6E7781">05</text>
-<text x="598.0" y="272" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="8.5" letter-spacing="0.3" fill="#6E7781" fill-opacity="0.75">second brain</text>
-<rect x="652" y="228" width="88" height="7" rx="3.5" fill="#E9EEF4" fill-opacity="0.13"/>
-<text x="696.0" y="256" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#6E7781">06</text>
-<text x="696.0" y="272" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="8.5" letter-spacing="0.3" fill="#6E7781" fill-opacity="0.75">recommend</text>
-<rect x="750" y="228" width="88" height="7" rx="3.5" fill="#E9EEF4" fill-opacity="0.13"/>
-<text x="794.0" y="256" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#6E7781">07</text>
-<text x="794.0" y="272" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="8.5" letter-spacing="0.3" fill="#6E7781" fill-opacity="0.75">build</text>
-<rect x="848" y="228" width="88" height="7" rx="3.5" fill="#E9EEF4" fill-opacity="0.13"/>
-<text x="892.0" y="256" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#6E7781">08</text>
-<text x="892.0" y="272" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="8.5" letter-spacing="0.3" fill="#6E7781" fill-opacity="0.75">evaluate</text>
-<rect x="946" y="228" width="88" height="7" rx="3.5" fill="#E9EEF4" fill-opacity="0.13"/>
-<text x="990.0" y="256" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#6E7781">09</text>
-<text x="990.0" y="272" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="8.5" letter-spacing="0.3" fill="#6E7781" fill-opacity="0.75">fine-tune</text>
-<rect x="1044" y="228" width="88" height="7" rx="3.5" fill="#E9EEF4" fill-opacity="0.13"/>
-<text x="1088.0" y="256" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#6E7781">10</text>
-<text x="1088.0" y="272" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="8.5" letter-spacing="0.3" fill="#6E7781" fill-opacity="0.75">production</text>
-<line x1="64" y1="294" x2="1136" y2="294" stroke="#E9EEF4" stroke-opacity="0.08" stroke-width="1"/>
-<text x="64" y="316" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" letter-spacing="0.6" fill="#9BA6B2">research → knowledge → recommendation → build</text>
-<text x="1136" y="316" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" letter-spacing="0.6" fill="#6E7781">MIT  ·  self-hosted  ·  $0–10 / mo</text>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A6B1BD" fill-opacity="0.75"/></marker><marker id="aa" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#FB923C"/></marker></defs>
+<rect width="1000" height="262" fill="#0D1117"/>
+<rect width="1000" height="262" fill="#0D1117"/>
+<rect x="0" y="0" width="4" height="262" fill="#FB923C"/>
+<text x="42" y="78" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="35" font-weight="650" letter-spacing="4.2" fill="#E9EEF4">PERSONAL RESEARCH INTELLIGENCE</text>
+<text x="44" y="107" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#A6B1BD">A research second brain, built ten times over.</text>
+<line x1="42" y1="140" x2="974" y2="140" stroke="#E9EEF4" stroke-opacity="0.13"/>
+<rect x="42.0" y="164" width="78.36363636363636" height="6" rx="3" fill="#FB923C"/>
+<text x="81.18181818181819" y="190" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#FB923C">00</text>
+<text x="81.18181818181819" y="205" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="8" fill="#7D8894">architecture</text>
+<rect x="127.36363636363636" y="164" width="78.36363636363636" height="6" rx="3" fill="#E9EEF4" fill-opacity="0.15"/>
+<text x="166.54545454545453" y="190" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#A6B1BD">01</text>
+<text x="166.54545454545453" y="205" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="8" fill="#7D8894">n8n</text>
+<rect x="212.72727272727272" y="164" width="78.36363636363636" height="6" rx="3" fill="#E9EEF4" fill-opacity="0.15"/>
+<text x="251.9090909090909" y="190" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#A6B1BD">02</text>
+<text x="251.9090909090909" y="205" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="8" fill="#7D8894">python rag</text>
+<rect x="298.09090909090907" y="164" width="78.36363636363636" height="6" rx="3" fill="#E9EEF4" fill-opacity="0.15"/>
+<text x="337.27272727272725" y="190" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#A6B1BD">03</text>
+<text x="337.27272727272725" y="205" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="8" fill="#7D8894">framework</text>
+<rect x="383.45454545454544" y="164" width="78.36363636363636" height="6" rx="3" fill="#E9EEF4" fill-opacity="0.15"/>
+<text x="422.6363636363636" y="190" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#A6B1BD">04</text>
+<text x="422.6363636363636" y="205" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="8" fill="#7D8894">agent</text>
+<rect x="468.8181818181818" y="164" width="78.36363636363636" height="6" rx="3" fill="#E9EEF4" fill-opacity="0.15"/>
+<text x="508.0" y="190" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#A6B1BD">05</text>
+<text x="508.0" y="205" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="8" fill="#7D8894">second brain</text>
+<rect x="554.1818181818181" y="164" width="78.36363636363636" height="6" rx="3" fill="#E9EEF4" fill-opacity="0.15"/>
+<text x="593.3636363636363" y="190" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#A6B1BD">06</text>
+<text x="593.3636363636363" y="205" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="8" fill="#7D8894">recommend</text>
+<rect x="639.5454545454545" y="164" width="78.36363636363636" height="6" rx="3" fill="#E9EEF4" fill-opacity="0.15"/>
+<text x="678.7272727272726" y="190" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#A6B1BD">07</text>
+<text x="678.7272727272726" y="205" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="8" fill="#7D8894">build</text>
+<rect x="724.9090909090909" y="164" width="78.36363636363636" height="6" rx="3" fill="#E9EEF4" fill-opacity="0.15"/>
+<text x="764.090909090909" y="190" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#A6B1BD">08</text>
+<text x="764.090909090909" y="205" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="8" fill="#7D8894">evaluate</text>
+<rect x="810.2727272727273" y="164" width="78.36363636363636" height="6" rx="3" fill="#E9EEF4" fill-opacity="0.15"/>
+<text x="849.4545454545454" y="190" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#A6B1BD">09</text>
+<text x="849.4545454545454" y="205" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="8" fill="#7D8894">fine-tune</text>
+<rect x="895.6363636363636" y="164" width="78.36363636363636" height="6" rx="3" fill="#E9EEF4" fill-opacity="0.15"/>
+<text x="934.8181818181818" y="190" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#A6B1BD">10</text>
+<text x="934.8181818181818" y="205" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="8" fill="#7D8894">production</text>
+<line x1="42" y1="228" x2="974" y2="228" stroke="#E9EEF4" stroke-opacity="0.08"/>
+<text x="42" y="249" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" letter-spacing="0.5" fill="#A6B1BD">research → knowledge → recommendation → build</text>
+<text x="974" y="249" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#7D8894">MIT · self-hosted · $0–10 / mo</text>
 </svg>

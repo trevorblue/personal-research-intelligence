@@ -3,13 +3,9 @@
   <img alt="Personal Research Intelligence — a research second brain, built ten times over" src="docs/assets/banner-light.svg">
 </picture>
 
-An AI system that researches continuously, turns what it finds into **structured
-knowledge with provenance**, remembers it, tells you what you're missing, and
-hands that accumulated context to a coding environment when you want to build
-something.
+An AI system that researches continuously, turns what it finds into **structured knowledge with provenance**, remembers it, tells you what you're missing, and hands that accumulated context to a coding environment when you want to build something.
 
-It is deliberately built **ten times**. Same product, next layer of technology
-each pass. The system is the syllabus.
+It is deliberately built **ten times**. Same product, next layer of technology each pass. The system is the syllabus.
 
 ---
 
@@ -28,8 +24,7 @@ each pass. The system is the syllabus.
 | 04 | a bridge from research to project spec to working code | a framework demo |
 | 05 | built by hand, one layer at a time, to actually learn the stack | an agent that acts without your approval |
 
-Design in full: **[docs/master-blueprint.md](docs/master-blueprint.md)** ·
-Everything to read and study: **[docs/resources.md](docs/resources.md)**
+Design in full: **[docs/master-blueprint.md](docs/master-blueprint.md)** · Everything to read and study: **[docs/resources.md](docs/resources.md)**
 
 ---
 
@@ -37,13 +32,9 @@ Everything to read and study: **[docs/resources.md](docs/resources.md)**
 
 > **Every phase rebuilds the same product with the next layer of technology.**
 >
-> Not a feature backlog. One spine, re-implemented — and each re-implementation
-> forces one slice of the stack to become properly understood. A technology is
-> adopted only when evaluation shows the current one can no longer keep up.
+> Not a feature backlog. One spine, re-implemented — and each re-implementation forces one slice of the stack to become properly understood. A technology is adopted only when evaluation shows the current one can no longer keep up.
 
-That is why each phase below is written as a **delta**: what got swapped out,
-what got added, and what survived untouched. If a phase can't state what it
-removes, it isn't a rebuild — it's scope creep.
+That is why each phase below is written as a **delta**: what got swapped out, what got added, and what survived untouched. If a phase can't state what it removes, it isn't a rebuild — it's scope creep.
 
 ### At a glance
 
@@ -63,10 +54,7 @@ removes, it isn't a rebuild — it's scope creep.
 
 ### What actually gets rebuilt
 
-Read this the way you'd read a build matrix. Every row is a subsystem; every
-column is the same product, re-implemented. Filled squares are where a subsystem
-is introduced, outlined squares where it is torn down and rebuilt, dots where it
-carries over untouched. Most rows are mostly dots — that is the point.
+Read this the way you'd read a build matrix. Every row is a subsystem; every column is the same product, re-implemented. Filled squares are where a subsystem is introduced, outlined squares where it is torn down and rebuilt, dots where it carries over untouched. Most rows are mostly dots — that is the point.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/system-map-dark.svg">
@@ -84,7 +72,6 @@ resources ....... learn (depth) · teach (for onboarding a collaborator)
 ```
 
 ---
----
 
 # 00 · Architecture and documentation
 
@@ -97,10 +84,7 @@ SURVIVES ....... all of it — this is the spec
 GATE ........... both collaborators have read and agreed it
 ```
 
-Vision, master blueprint, knowledge model, agent design, evaluation framework,
-roadmap, collaboration rules, and the first Architecture Decision Record. No
-product code. The point is to make the expensive decisions on paper, where
-changing your mind is free.
+Vision, master blueprint, knowledge model, agent design, evaluation framework, roadmap, collaboration rules, and the first Architecture Decision Record. No product code. The point is to make the expensive decisions on paper, where changing your mind is free.
 
 **Learn** — [Building Effective AI Agents](https://www.anthropic.com/engineering/building-effective-agents) (Anthropic) for the simplicity argument that governs the whole roadmap · [Knowledge Graphs](https://arxiv.org/abs/2003.02320) (Hogan et al.), chapters on identity, context and provenance · [How to Take Smart Notes](https://takesmartnotes.com/) for why atomicity and linking matter · [Architecture Patterns with Python](https://www.cosmicpython.com/), free online, for the repository/service-layer shape of the knowledge core.
 
@@ -121,31 +105,16 @@ GATE ........... explain every node, and the code that would replace it
 
 ### What we build
 
-An n8n workflow you hand a topic — say *retrieval-augmented generation
-evaluation*. It searches arXiv, de-duplicates, asks an LLM to **summarise and
-score each paper for relevance**, extracts metadata and key claims into a
-structured record, stores those records and embeds each summary, then sends you
-a **digest** of what's worth reading.
+An n8n workflow you hand a topic — say *retrieval-augmented generation evaluation*. It searches arXiv, de-duplicates, asks an LLM to **summarise and score each paper for relevance**, extracts metadata and key claims into a structured record, stores those records and embeds each summary, then sends you a **digest** of what's worth reading.
 
-A genuinely useful tool in a weekend. Deliberately small. n8n is chosen here for
-one reason: **you can watch the data move.** Every intermediate value is visible,
-which is worth a great deal before anyone writes Python.
+A genuinely useful tool in a weekend. Deliberately small. n8n is chosen here for one reason: **you can watch the data move.** Every intermediate value is visible, which is worth a great deal before anyone writes Python.
 
 ### The pipeline
 
-```mermaid
-flowchart TD
-    T[trigger<br/>manual or schedule] --> S[search arXiv<br/>topic + date range]
-    S --> DD[collect and de-duplicate]
-    DD --> LOOP{for each paper}
-    LOOP --> SUM[LLM node<br/>summarise + score relevance]
-    SUM --> EX[extract metadata<br/>title · authors · claims · limitations]
-    EX --> ST[(store<br/>JSON / SQLite)]
-    EX --> EM[embed summary]
-    EM --> QD[(Qdrant)]
-    EX --> DG[assemble digest]
-    DG --> TG[send to Telegram]
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/phase-01-dark.svg">
+  <img alt="Trigger, search arXiv, de-duplicate, analyse with an LLM, extract claims, then store to SQLite and Qdrant and send a Telegram digest" src="docs/assets/phase-01-light.svg">
+</picture>
 
 ### Stack
 
@@ -213,34 +182,14 @@ GATE ........... explain every component and design choice; baseline metrics exi
 
 ### What we build
 
-Topic in, digest out — as a Python package with separable, tested modules. This
-is where n8n's convenient boxes become code you wrote and can debug. **The most
-important phase in the roadmap.** Everything after it is easier or harder
-depending on how honestly this one is done.
+Topic in, digest out — as a Python package with separable, tested modules. This is where n8n's convenient boxes become code you wrote and can debug. **The most important phase in the roadmap.** Everything after it is easier or harder depending on how honestly this one is done.
 
 ### The pipeline
 
-```mermaid
-flowchart LR
-    Q[topic or query]
-    subgraph ING[ingestion]
-      A[arxiv.py] --> P[pdf_parser.py] --> C[cleaner.py]
-    end
-    subgraph IDX[index]
-      CH[chunker.py] --> EMB[embedder.py] --> VS[(Qdrant)]
-    end
-    subgraph RET[retrieval]
-      R[retriever.py] --> RR[reranker.py]
-    end
-    Q --> A
-    C --> CH
-    Q --> R
-    VS --> R
-    RR --> GEN[llm — client · prompts · parser<br/>summarise · score · extract claims]
-    GEN --> STO[store.py to SQLite]
-    GEN --> DIG[digest.py to Telegram]
-    GEN --> EVAL[evaluation — metrics.py]
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/phase-02-dark.svg">
+  <img alt="Ingestion, index, retrieval, generation and output as Python modules, with an evaluation harness attached to generation" src="docs/assets/phase-02-light.svg">
+</picture>
 
 ### How we build it
 
@@ -301,28 +250,16 @@ GATE ........... matches or beats phase 02, and you can name what only an agent 
 
 ### What we build
 
-Phase 02 rebuilt on LangChain components — loaders, splitters, vector stores,
-retrievers, tools. Then, **only if** the flow genuinely needs branching, loops,
-retries and human-approval pauses, lifted into a LangGraph state graph.
+Phase 02 rebuilt on LangChain components — loaders, splitters, vector stores, retrievers, tools. Then, **only if** the flow genuinely needs branching, loops, retries and human-approval pauses, lifted into a LangGraph state graph.
 
-The purpose is not to adopt a framework. It is to be able to say precisely what
-the framework abstracts, having already written that code yourself.
+The purpose is not to adopt a framework. It is to be able to say precisely what the framework abstracts, having already written that code yourself.
 
 ### The pipeline
 
-```mermaid
-flowchart TD
-    Q[query] --> PLAN[query planning chain]
-    PLAN --> RETR[retriever<br/>vector store + reranker]
-    RETR --> GRADE{results good enough?}
-    GRADE -- no --> REFORM[reformulate query]
-    REFORM --> RETR
-    GRADE -- yes --> SYNTH[synthesis chain<br/>summarise · compare · score]
-    SYNTH --> HITL{store this knowledge?}
-    HITL -- approve --> STORE[(knowledge store)]
-    HITL -- reject --> DROP[discard]
-    SYNTH --> DIG[digest]
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/phase-03-dark.svg">
+  <img alt="Plan, retrieve, grade, synthesise and approve, with a retry loop back to retrieval when results are weak" src="docs/assets/phase-03-light.svg">
+</picture>
 
 ### Delta
 
@@ -365,29 +302,16 @@ GATE ........... measurably better quality OR efficiency than the fixed pipeline
 
 ### What we build
 
-An agent that plans a research question into sub-questions, chooses its own
-tools, tracks session state and budget, and stops at approval points before
-writing knowledge.
+An agent that plans a research question into sub-questions, chooses its own tools, tracks session state and budget, and stops at approval points before writing knowledge.
 
-**Explicitly a single agent.** Multi-agent is not the starting point and may
-never be the answer — it gets considered in this phase only if evaluation shows
-one agent cannot cope. Capabilities first, agent count last.
+**Explicitly a single agent.** Multi-agent is not the starting point and may never be the answer — it gets considered in this phase only if evaluation shows one agent cannot cope. Capabilities first, agent count last.
 
 ### The pipeline
 
-```mermaid
-flowchart TD
-    Q[research question] --> AG((agent<br/>plan · act · observe · repeat))
-    AG <--> T1[search]
-    AG <--> T2[retrieve and rerank]
-    AG <--> T3[analyse and extract claims]
-    AG <--> T4[critique]
-    AG <--> T5[store knowledge]
-    AG --> STATE[(session state<br/>sub-questions · sources seen · budget spent)]
-    AG --> APP{human approval}
-    APP -- granted --> KS[(knowledge core)]
-    AG --> ANS[answer with citations]
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/phase-04-dark.svg">
+  <img alt="A question reaches an agent that calls search, retrieve, analyse, critique and store tools, tracks state and budget, and passes an approval gate before writing knowledge" src="docs/assets/phase-04-light.svg">
+</picture>
 
 ### Delta
 
@@ -432,27 +356,14 @@ GATE ........... 50+ papers processed; every claim answers "where did this come 
 
 ### What we build
 
-The hardest part of the project. "Store a summary" becomes **extract structured
-claims, attach provenance, assign a trust level, connect to what's already
-known** — across three complementary stores, plus a model of what *you* know.
+The hardest part of the project. "Store a summary" becomes **extract structured claims, attach provenance, assign a trust level, connect to what's already known** — across three complementary stores, plus a model of what *you* know.
 
 ### The pipeline
 
-```mermaid
-flowchart LR
-    IN[analysed paper] --> EXT[extraction<br/>claims · methods · results · entities]
-    EXT --> PROV[provenance<br/>source · section · date · confidence]
-    PROV --> TRUST[trust level<br/>unverified to AI to cross-checked to human]
-    subgraph CORE[knowledge core]
-      VDB[(vector DB<br/>semantic search)]
-      SDB[(structured DB<br/>provenance · relations · experiments)]
-      VAULT[(Obsidian vault<br/>human-readable, wikilinked)]
-    end
-    TRUST --> VDB
-    TRUST --> SDB
-    TRUST --> VAULT
-    SDB --> PKM[personal knowledge model<br/>what you know · are learning · are missing]
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/phase-05-dark.svg">
+  <img alt="An analysed paper is extracted into claims, given provenance and a trust level, then written to the vector DB, structured DB and Obsidian vault" src="docs/assets/phase-05-light.svg">
+</picture>
 
 ### Delta
 
@@ -502,25 +413,14 @@ GATE ........... surfaces what you'd have missed, without drowning you
 
 ### What we build
 
-A scheduled discovery loop that scores new work against your knowledge model,
-then decides whether to interrupt you now, hold it for a digest, or stay quiet.
-**Knowing when not to notify is the feature.**
+A scheduled discovery loop that scores new work against your knowledge model, then decides whether to interrupt you now, hold it for a digest, or stay quiet. **Knowing when not to notify is the feature.**
 
 ### The pipeline
 
-```mermaid
-flowchart TD
-    CRON[scheduled scan<br/>tracked topics and feeds] --> NEW[candidates]
-    NEW --> SCORE[score against your model<br/>relevance · novelty · gap-fit · recency − duplication]
-    SCORE --> DECIDE{threshold}
-    DECIDE -- high --> NOW[notify now]
-    DECIDE -- medium --> WEEK[weekly digest]
-    DECIDE -- low --> QUIET[save silently]
-    NOW --> LABEL[label — new · connection · idea · deep-dive · remember · related]
-    LABEL --> FB[capture reaction]
-    FB --> PREF[update preference model]
-    PREF --> SCORE
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/phase-06-dark.svg">
+  <img alt="Scan, score against your model, decide a threshold, deliver labelled, capture feedback, and feed the preference model back into scoring" src="docs/assets/phase-06-light.svg">
+</picture>
 
 ### Delta
 
@@ -563,19 +463,12 @@ GATE ........... generated specs cite real stored knowledge, and the context dem
 
 ### What we build
 
-The loop closes. Accumulated knowledge becomes a project specification handed to
-a coding environment; results, decisions and rejected approaches come back as
-new knowledge. The brain is the **context provider**, never the code host.
+The loop closes. Accumulated knowledge becomes a project specification handed to a coding environment; results, decisions and rejected approaches come back as new knowledge. The brain is the **context provider**, never the code host.
 
-```mermaid
-flowchart LR
-    IDEA[idea<br/>from research · recommendation · you] --> CTX[assemble context<br/>knowledge · papers · past experiments · decisions]
-    CTX --> SPEC[project spec<br/>problem · architecture · choices with provenance · eval plan]
-    SPEC --> CODE[coding environment]
-    CODE --> EXP[build and experiment]
-    EXP --> RES[results · decisions · what was rejected and why]
-    RES --> KC[(knowledge core)]
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/phase-07-dark.svg">
+  <img alt="Idea to context to spec to coding agent to experiment to result, with results looping back into context" src="docs/assets/phase-07-light.svg">
+</picture>
 
 ### Delta
 
@@ -611,19 +504,10 @@ SURVIVES ....... every subsystem — this measures, it does not modify
 GATE ........... any change can be stated as "moved metric X by Y on dataset Z"
 ```
 
-```mermaid
-flowchart TD
-    SUITE[benchmark suite] --> RQ[retrieval<br/>Recall@K · Precision@K · MRR · nDCG]
-    SUITE --> AQ[answers<br/>faithfulness · citation correctness · completeness]
-    SUITE --> AGT[agent<br/>tool accuracy · wasted calls · cost · latency]
-    SUITE --> RC[recommendations<br/>precision · novelty · gap detection]
-    SUITE --> KQ[knowledge<br/>provenance completeness · temporal accuracy]
-    RQ --> AB[A/B harness<br/>version N against N−1]
-    AQ --> AB
-    AGT --> AB
-    RC --> AB
-    KQ --> AB
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/phase-08-dark.svg">
+  <img alt="A benchmark suite feeding retrieval, answer, agent, recommendation and knowledge metrics into an A/B harness" src="docs/assets/phase-08-light.svg">
+</picture>
 
 ### Delta
 
@@ -664,16 +548,10 @@ SURVIVES ....... RAG, the agent, the core — fine-tuning augments, never replac
 GATE ........... beats base-plus-prompting on held-out data, or it doesn't ship
 ```
 
-```mermaid
-flowchart LR
-    FAIL[a failure mode phase 08 isolated] --> DATA[curate training pairs<br/>from your own vault]
-    DATA --> TUNE[LoRA / QLoRA fine-tune]
-    TUNE --> CMP{compare on held-out data}
-    CMP --> B1[base + prompting]
-    CMP --> B2[RAG + prompting]
-    CMP --> B3[RAG + LoRA]
-    CMP --> B4[RAG + QLoRA]
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/phase-09-dark.svg">
+  <img alt="An isolated failure mode becomes a curated dataset and a fine-tune, compared four ways against base and RAG baselines" src="docs/assets/phase-09-light.svg">
+</picture>
 
 ### Delta
 
@@ -713,15 +591,10 @@ SURVIVES ....... all research, knowledge, recommendation and build logic
 GATE ........... someone who isn't you can use it, and you can see what it costs
 ```
 
-```mermaid
-flowchart TD
-    C[clients<br/>Obsidian · web · CLI] --> API[FastAPI<br/>auth · rate limiting]
-    API --> CORE[(knowledge core and agent)]
-    API --> WK[background workers<br/>scans · ingestion · digests]
-    CORE --> OBS[observability<br/>traces · metrics · cost per request]
-    WK --> OBS
-    OBS --> CI[CI/CD to deploy]
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/phase-10-dark.svg">
+  <img alt="Clients call FastAPI, which fronts the core, agent and background workers, all reporting to observability and CI/CD" src="docs/assets/phase-10-light.svg">
+</picture>
 
 ### Delta
 
@@ -749,7 +622,6 @@ flowchart TD
 
 **Retrofit tracing early.** "Why did it choose that paper, what did it cost, where did the thirty seconds go" is unanswerable after the fact.
 
----
 ---
 
 ## Principles
@@ -798,15 +670,13 @@ personal-research-intelligence/
 └── tests/
 ```
 
-> Phase directories currently cover a subset of the ten phases and will be
-> realigned — see [master-blueprint §18.3](docs/master-blueprint.md).
+> Phase directories currently cover a subset of the ten phases and will be realigned — see [master-blueprint §18.3](docs/master-blueprint.md).
 
 ---
 
 ## Cost
 
-Free or near-free through phase 09. Money enters at exactly one place, and the
-model router is what keeps it there.
+Free or near-free through phase 09. Money enters at exactly one place, and the model router is what keeps it there.
 
 | component | approach | cost |
 |---|---|---|
@@ -822,10 +692,7 @@ model router is what keeps it there.
 
 ## Working together
 
-`main` always works. Split by **capability, not by file**. Branch per feature,
-merge by PR. What travels through git and what stays local — n8n exports, the
-vault, secrets, vector data — is set out in
-**[docs/collaboration.md](docs/collaboration.md)**.
+`main` always works. Split by **capability, not by file**. Branch per feature, merge by PR. What travels through git and what stays local — n8n exports, the vault, secrets, vector data — is set out in **[docs/collaboration.md](docs/collaboration.md)**.
 
 ```bash
 git clone https://github.com/trevorblue/personal-research-intelligence
@@ -834,11 +701,7 @@ cp .env.example .env        # add keys
 bash scripts/setup.sh       # env + Qdrant + n8n
 ```
 
-**Teaching order matters.** Never introduce a tool before the problem it solves
-has been felt: n8n before Python so orchestration is visible; raw Python before
-LangChain so the abstraction means something; a fixed pipeline before an agent so
-autonomy has a baseline to beat. A suggested ten-week track is in
-[resources.md §27](docs/resources.md).
+**Teaching order matters.** Never introduce a tool before the problem it solves has been felt: n8n before Python so orchestration is visible; raw Python before LangChain so the abstraction means something; a fixed pipeline before an agent so autonomy has a baseline to beat. A suggested ten-week track is in [resources.md §27](docs/resources.md).
 
 ---
 

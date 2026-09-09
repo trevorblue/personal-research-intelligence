@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 244" width="1000" height="244" role="img" aria-label="Phase 2 pipeline">
+<title>Phase 2 pipeline</title>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4E5864" fill-opacity="0.75"/></marker><marker id="aa" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#C2410C"/></marker></defs>
+<rect width="1000" height="244" fill="#FFFFFF"/>
+<text x="26" y="30" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" letter-spacing="2.2" fill="#7B8592">PHASE 02 · THE SAME PIPELINE, IN PYTHON</text>
+<rect x="26.0" y="74" width="165.6" height="58" rx="5" fill="none" stroke="#12161C" stroke-opacity="0.26" stroke-width="1"/>
+<text x="108.8" y="101.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" letter-spacing="1.2" fill="#12161C">INGESTION</text>
+<text x="108.8" y="118.0" text-anchor="middle" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#7B8592">arxiv · pdf · clean</text>
+<rect x="221.6" y="74" width="165.6" height="58" rx="5" fill="none" stroke="#12161C" stroke-opacity="0.26" stroke-width="1"/>
+<text x="304.4" y="101.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" letter-spacing="1.2" fill="#12161C">INDEX</text>
+<text x="304.4" y="118.0" text-anchor="middle" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#7B8592">chunk · embed</text>
+<line x1="196.6" y1="103.0" x2="217.6" y2="103.0" stroke="#4E5864" stroke-opacity="0.5" stroke-width="1.2" marker-end="url(#ar)"/>
+<rect x="417.2" y="74" width="165.6" height="58" rx="5" fill="none" stroke="#12161C" stroke-opacity="0.26" stroke-width="1"/>
+<text x="500.0" y="101.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" letter-spacing="1.2" fill="#12161C">RETRIEVAL</text>
+<text x="500.0" y="118.0" text-anchor="middle" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#7B8592">search · rerank</text>
+<line x1="392.2" y1="103.0" x2="413.2" y2="103.0" stroke="#4E5864" stroke-opacity="0.5" stroke-width="1.2" marker-end="url(#ar)"/>
+<rect x="612.8" y="74" width="165.6" height="58" rx="5" fill="none" stroke="#12161C" stroke-opacity="0.26" stroke-width="1"/>
+<text x="695.5999999999999" y="101.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" letter-spacing="1.2" fill="#12161C">GENERATION</text>
+<text x="695.5999999999999" y="118.0" text-anchor="middle" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#7B8592">summarise · extract</text>
+<line x1="587.8" y1="103.0" x2="608.8" y2="103.0" stroke="#4E5864" stroke-opacity="0.5" stroke-width="1.2" marker-end="url(#ar)"/>
+<rect x="808.4" y="74" width="165.6" height="58" rx="5" fill="none" stroke="#12161C" stroke-opacity="0.26" stroke-width="1"/>
+<text x="891.1999999999999" y="101.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" letter-spacing="1.2" fill="#12161C">OUTPUT</text>
+<text x="891.1999999999999" y="118.0" text-anchor="middle" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#7B8592">store · digest</text>
+<line x1="783.4" y1="103.0" x2="804.4" y2="103.0" stroke="#4E5864" stroke-opacity="0.5" stroke-width="1.2" marker-end="url(#ar)"/>
+<text x="108.8" y="152" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="0.8" fill="#7B8592">arxiv.py</text>
+<text x="304.4" y="152" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="0.8" fill="#7B8592">chunker.py</text>
+<text x="500.0" y="152" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="0.8" fill="#7B8592">retriever.py</text>
+<text x="695.5999999999999" y="152" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="0.8" fill="#7B8592">prompts.py</text>
+<text x="891.1999999999999" y="152" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="0.8" fill="#7B8592">store.py</text>
+<rect x="370.0" y="178" width="260" height="46" rx="5" fill="none" stroke="#C2410C" stroke-opacity="0.95" stroke-width="1.5"/>
+<text x="500.0" y="199.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" letter-spacing="1.2" fill="#C2410C">EVALUATION</text>
+<text x="500.0" y="216.0" text-anchor="middle" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#7B8592">Recall@K · MRR · faithfulness</text>
+<path d="M695.5999999999999 132 C695.5999999999999 160, 500.0 155, 500.0 173" fill="none" stroke="#C2410C" stroke-opacity="0.9" stroke-width="1.2" marker-end="url(#aa)"/>
+<text x="26" y="232" text-anchor="start" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="0.8" fill="#7B8592">no framework — every box is a function you wrote and tested</text>
+</svg>

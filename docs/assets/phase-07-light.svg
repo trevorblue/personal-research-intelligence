@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 218" width="1000" height="218" role="img" aria-label="Phase 7 build loop">
+<title>Phase 7 build loop</title>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4E5864" fill-opacity="0.75"/></marker><marker id="aa" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#C2410C"/></marker></defs>
+<rect width="1000" height="218" fill="#FFFFFF"/>
+<text x="26" y="30" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" letter-spacing="2.2" fill="#7B8592">PHASE 07 · KNOWLEDGE BECOMES CODE</text>
+<rect x="26.0" y="66" width="139.66666666666666" height="58" rx="5" fill="none" stroke="#12161C" stroke-opacity="0.26" stroke-width="1"/>
+<text x="95.83333333333333" y="99.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" letter-spacing="1.2" fill="#12161C">IDEA</text>
+<rect x="187.66666666666666" y="66" width="139.66666666666666" height="58" rx="5" fill="none" stroke="#12161C" stroke-opacity="0.26" stroke-width="1"/>
+<text x="257.5" y="93.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" letter-spacing="1.2" fill="#12161C">CONTEXT</text>
+<text x="257.5" y="110.0" text-anchor="middle" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#7B8592">what we already know</text>
+<line x1="170.66666666666666" y1="95.0" x2="183.66666666666666" y2="95.0" stroke="#4E5864" stroke-opacity="0.5" stroke-width="1.2" marker-end="url(#ar)"/>
+<rect x="349.3333333333333" y="66" width="139.66666666666666" height="58" rx="5" fill="none" stroke="#12161C" stroke-opacity="0.26" stroke-width="1"/>
+<text x="419.16666666666663" y="93.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" letter-spacing="1.2" fill="#12161C">SPEC</text>
+<text x="419.16666666666663" y="110.0" text-anchor="middle" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#7B8592">with provenance</text>
+<line x1="332.3333333333333" y1="95.0" x2="345.3333333333333" y2="95.0" stroke="#4E5864" stroke-opacity="0.5" stroke-width="1.2" marker-end="url(#ar)"/>
+<rect x="511.0" y="66" width="139.66666666666666" height="58" rx="5" fill="none" stroke="#12161C" stroke-opacity="0.26" stroke-width="1"/>
+<text x="580.8333333333334" y="99.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" letter-spacing="1.2" fill="#12161C">CODING AGENT</text>
+<line x1="494.0" y1="95.0" x2="507.0" y2="95.0" stroke="#4E5864" stroke-opacity="0.5" stroke-width="1.2" marker-end="url(#ar)"/>
+<rect x="672.6666666666666" y="66" width="139.66666666666666" height="58" rx="5" fill="none" stroke="#12161C" stroke-opacity="0.26" stroke-width="1"/>
+<text x="742.5" y="99.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" letter-spacing="1.2" fill="#12161C">EXPERIMENT</text>
+<line x1="655.6666666666666" y1="95.0" x2="668.6666666666666" y2="95.0" stroke="#4E5864" stroke-opacity="0.5" stroke-width="1.2" marker-end="url(#ar)"/>
+<rect x="834.3333333333333" y="66" width="139.66666666666666" height="58" rx="5" fill="none" stroke="#12161C" stroke-opacity="0.26" stroke-width="1"/>
+<text x="904.1666666666666" y="99.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" letter-spacing="1.2" fill="#12161C">RESULT</text>
+<line x1="817.3333333333333" y1="95.0" x2="830.3333333333333" y2="95.0" stroke="#4E5864" stroke-opacity="0.5" stroke-width="1.2" marker-end="url(#ar)"/>
+<path d="M904.1666666666666 132 C904.1666666666666 186, 257.5 186, 257.5 134" fill="none" stroke="#C2410C" stroke-opacity="0.9" stroke-width="1.2" marker-end="url(#aa)"/>
+<text x="580.8333333333333" y="206" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="0.8" fill="#C2410C">results, decisions and dead ends all become knowledge</text>
+</svg>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 264" width="1000" height="264" role="img" aria-label="Phase 5 knowledge core">
+<title>Phase 5 knowledge core</title>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A6B1BD" fill-opacity="0.75"/></marker><marker id="aa" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#FB923C"/></marker></defs>
+<rect width="1000" height="264" fill="#0D1117"/>
+<text x="26" y="30" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" letter-spacing="2.2" fill="#7D8894">PHASE 05 · EVIDENCE BECOMES KNOWLEDGE</text>
+<rect x="26.0" y="66" width="214.5" height="58" rx="5" fill="none" stroke="#E9EEF4" stroke-opacity="0.26" stroke-width="1"/>
+<text x="133.25" y="93.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" letter-spacing="1.2" fill="#E9EEF4">PAPER</text>
+<text x="133.25" y="110.0" text-anchor="middle" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#7D8894">analysed</text>
+<rect x="270.5" y="66" width="214.5" height="58" rx="5" fill="none" stroke="#E9EEF4" stroke-opacity="0.26" stroke-width="1"/>
+<text x="377.75" y="93.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" letter-spacing="1.2" fill="#E9EEF4">EXTRACT</text>
+<text x="377.75" y="110.0" text-anchor="middle" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#7D8894">claims · methods · results</text>
+<line x1="245.5" y1="95.0" x2="266.5" y2="95.0" stroke="#A6B1BD" stroke-opacity="0.5" stroke-width="1.2" marker-end="url(#ar)"/>
+<rect x="515.0" y="66" width="214.5" height="58" rx="5" fill="none" stroke="#E9EEF4" stroke-opacity="0.26" stroke-width="1"/>
+<text x="622.25" y="93.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" letter-spacing="1.2" fill="#E9EEF4">PROVENANCE</text>
+<text x="622.25" y="110.0" text-anchor="middle" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#7D8894">source · section · date</text>
+<line x1="490.0" y1="95.0" x2="511.0" y2="95.0" stroke="#A6B1BD" stroke-opacity="0.5" stroke-width="1.2" marker-end="url(#ar)"/>
+<rect x="759.5" y="66" width="214.5" height="58" rx="5" fill="none" stroke="#FB923C" stroke-opacity="0.95" stroke-width="1.5"/>
+<text x="866.75" y="93.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" letter-spacing="1.2" fill="#FB923C">TRUST</text>
+<text x="866.75" y="110.0" text-anchor="middle" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#7D8894">AI → cross-checked → human</text>
+<line x1="734.5" y1="95.0" x2="755.5" y2="95.0" stroke="#A6B1BD" stroke-opacity="0.5" stroke-width="1.2" marker-end="url(#ar)"/>
+<path d="M866.75 128 V152" fill="none" stroke="#FB923C" stroke-opacity="0.85" stroke-width="1.2"/>
+<path d="M192 152 H866.75" fill="none" stroke="#FB923C" stroke-opacity="0.85" stroke-width="1.2"/>
+<path d="M192 152 V172" fill="none" stroke="#FB923C" stroke-opacity="0.85" stroke-width="1.2" marker-end="url(#aa)"/>
+<path d="M498 152 V172" fill="none" stroke="#FB923C" stroke-opacity="0.85" stroke-width="1.2" marker-end="url(#aa)"/>
+<path d="M804 152 V172" fill="none" stroke="#FB923C" stroke-opacity="0.85" stroke-width="1.2" marker-end="url(#aa)"/>
+<rect x="52" y="176" width="280" height="50" rx="5" fill="none" stroke="#E9EEF4" stroke-opacity="0.26" stroke-width="1"/>
+<text x="192.0" y="199.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" letter-spacing="1.2" fill="#E9EEF4">VECTOR DB</text>
+<text x="192.0" y="216.0" text-anchor="middle" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#7D8894">semantic search</text>
+<rect x="358" y="176" width="280" height="50" rx="5" fill="none" stroke="#E9EEF4" stroke-opacity="0.26" stroke-width="1"/>
+<text x="498.0" y="199.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" letter-spacing="1.2" fill="#E9EEF4">STRUCTURED DB</text>
+<text x="498.0" y="216.0" text-anchor="middle" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#7D8894">relations · experiments</text>
+<rect x="664" y="176" width="280" height="50" rx="5" fill="none" stroke="#E9EEF4" stroke-opacity="0.26" stroke-width="1"/>
+<text x="804.0" y="199.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" letter-spacing="1.2" fill="#E9EEF4">OBSIDIAN</text>
+<text x="804.0" y="216.0" text-anchor="middle" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#7D8894">human-readable</text>
+<text x="26" y="250" text-anchor="start" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="0.8" fill="#7D8894">every claim resolves to a real identifier and a verifiable span — verified against the source, not against the model</text>
+</svg>

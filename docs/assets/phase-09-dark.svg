@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 230" width="1000" height="230" role="img" aria-label="Phase 9 fine-tuning">
+<title>Phase 9 fine-tuning</title>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A6B1BD" fill-opacity="0.75"/></marker><marker id="aa" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#FB923C"/></marker></defs>
+<rect width="1000" height="230" fill="#0D1117"/>
+<text x="26" y="30" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" letter-spacing="2.2" fill="#7D8894">PHASE 09 · ONE PROVEN WEAK SPOT</text>
+<rect x="26.0" y="66" width="181.33333333333334" height="58" rx="5" fill="none" stroke="#E9EEF4" stroke-opacity="0.26" stroke-width="1"/>
+<text x="116.66666666666667" y="93.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" letter-spacing="1.2" fill="#E9EEF4">FAILURE MODE</text>
+<text x="116.66666666666667" y="110.0" text-anchor="middle" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#7D8894">isolated in phase 08</text>
+<rect x="237.33333333333334" y="66" width="181.33333333333334" height="58" rx="5" fill="none" stroke="#E9EEF4" stroke-opacity="0.26" stroke-width="1"/>
+<text x="328.0" y="93.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" letter-spacing="1.2" fill="#E9EEF4">DATASET</text>
+<text x="328.0" y="110.0" text-anchor="middle" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#7D8894">curated from your vault</text>
+<line x1="212.33333333333334" y1="95.0" x2="233.33333333333334" y2="95.0" stroke="#A6B1BD" stroke-opacity="0.5" stroke-width="1.2" marker-end="url(#ar)"/>
+<rect x="448.6666666666667" y="66" width="181.33333333333334" height="58" rx="5" fill="none" stroke="#FB923C" stroke-opacity="0.95" stroke-width="1.5"/>
+<text x="539.3333333333334" y="93.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" letter-spacing="1.2" fill="#FB923C">FINE-TUNE</text>
+<text x="539.3333333333334" y="110.0" text-anchor="middle" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#7D8894">LoRA / QLoRA</text>
+<line x1="423.6666666666667" y1="95.0" x2="444.6666666666667" y2="95.0" stroke="#A6B1BD" stroke-opacity="0.5" stroke-width="1.2" marker-end="url(#ar)"/>
+<rect x="678.0" y="58" width="220" height="32" rx="5" fill="none" stroke="#E9EEF4" stroke-opacity="0.26" stroke-width="1"/>
+<text x="788.0" y="78.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" letter-spacing="1.2" fill="#E9EEF4">BASE + PROMPT</text>
+<path d="M636.0 99 C650.0 99, 650.0 74, 673.0 74" fill="none" stroke="#A6B1BD" stroke-opacity="0.5" stroke-width="1.2" marker-end="url(#ar)"/>
+<rect x="678.0" y="98" width="220" height="32" rx="5" fill="none" stroke="#E9EEF4" stroke-opacity="0.26" stroke-width="1"/>
+<text x="788.0" y="118.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" letter-spacing="1.2" fill="#E9EEF4">RAG + PROMPT</text>
+<path d="M636.0 99 C650.0 99, 650.0 114, 673.0 114" fill="none" stroke="#A6B1BD" stroke-opacity="0.5" stroke-width="1.2" marker-end="url(#ar)"/>
+<rect x="678.0" y="138" width="220" height="32" rx="5" fill="none" stroke="#E9EEF4" stroke-opacity="0.26" stroke-width="1"/>
+<text x="788.0" y="158.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" letter-spacing="1.2" fill="#E9EEF4">RAG + LORA</text>
+<path d="M636.0 99 C650.0 99, 650.0 154, 673.0 154" fill="none" stroke="#A6B1BD" stroke-opacity="0.5" stroke-width="1.2" marker-end="url(#ar)"/>
+<rect x="678.0" y="178" width="220" height="32" rx="5" fill="none" stroke="#E9EEF4" stroke-opacity="0.26" stroke-width="1"/>
+<text x="788.0" y="198.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" letter-spacing="1.2" fill="#E9EEF4">RAG + QLORA</text>
+<path d="M636.0 99 C650.0 99, 650.0 194, 673.0 194" fill="none" stroke="#A6B1BD" stroke-opacity="0.5" stroke-width="1.2" marker-end="url(#ar)"/>
+<text x="26" y="218" text-anchor="start" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="0.8" fill="#7D8894">roughly 500 clean examples beat 5,000 noisy ones — which is why this phase cannot come earlier</text>
+</svg>

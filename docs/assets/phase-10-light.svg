@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 236" width="1000" height="236" role="img" aria-label="Phase 10 production">
+<title>Phase 10 production</title>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4E5864" fill-opacity="0.75"/></marker><marker id="aa" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#C2410C"/></marker></defs>
+<rect width="1000" height="236" fill="#FFFFFF"/>
+<text x="26" y="30" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" letter-spacing="2.2" fill="#7B8592">PHASE 10 · SOMEONE ELSE CAN USE IT</text>
+<rect x="26" y="92" width="158" height="58" rx="5" fill="none" stroke="#12161C" stroke-opacity="0.26" stroke-width="1"/>
+<text x="105.0" y="119.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" letter-spacing="1.2" fill="#12161C">CLIENTS</text>
+<text x="105.0" y="136.0" text-anchor="middle" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#7B8592">obsidian · web · cli</text>
+<rect x="226" y="92" width="168" height="58" rx="5" fill="none" stroke="#C2410C" stroke-opacity="0.95" stroke-width="1.5"/>
+<text x="310.0" y="119.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" letter-spacing="1.2" fill="#C2410C">FASTAPI</text>
+<text x="310.0" y="136.0" text-anchor="middle" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#7B8592">auth · rate limit</text>
+<rect x="436" y="62" width="190" height="52" rx="5" fill="none" stroke="#12161C" stroke-opacity="0.26" stroke-width="1"/>
+<text x="531.0" y="92.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" letter-spacing="1.2" fill="#12161C">CORE + AGENT</text>
+<rect x="436" y="130" width="190" height="52" rx="5" fill="none" stroke="#12161C" stroke-opacity="0.26" stroke-width="1"/>
+<text x="531.0" y="154.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" letter-spacing="1.2" fill="#12161C">WORKERS</text>
+<text x="531.0" y="171.0" text-anchor="middle" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#7B8592">scans · digests</text>
+<rect x="668" y="92" width="190" height="58" rx="5" fill="none" stroke="#C2410C" stroke-opacity="0.95" stroke-width="1.5"/>
+<text x="763.0" y="119.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" letter-spacing="1.2" fill="#C2410C">OBSERVABILITY</text>
+<text x="763.0" y="136.0" text-anchor="middle" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#7B8592">traces · cost</text>
+<line x1="187" y1="121" x2="221" y2="121" stroke="#4E5864" stroke-opacity="0.5" stroke-width="1.2" marker-end="url(#ar)"/>
+<path d="M397 112 C418 112, 412 88, 431 88" fill="none" stroke="#4E5864" stroke-opacity="0.5" stroke-width="1.2" marker-end="url(#ar)"/>
+<path d="M397 130 C418 130, 412 156, 431 156" fill="none" stroke="#4E5864" stroke-opacity="0.5" stroke-width="1.2" marker-end="url(#ar)"/>
+<path d="M629 88 C650 88, 644 112, 663 112" fill="none" stroke="#4E5864" stroke-opacity="0.5" stroke-width="1.2" marker-end="url(#ar)"/>
+<path d="M629 156 C650 156, 644 130, 663 130" fill="none" stroke="#4E5864" stroke-opacity="0.5" stroke-width="1.2" marker-end="url(#ar)"/>
+<rect x="668" y="172" width="190" height="40" rx="5" fill="none" stroke="#12161C" stroke-opacity="0.26" stroke-width="1"/>
+<text x="763.0" y="196.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" letter-spacing="1.2" fill="#12161C">CI / CD</text>
+<line x1="763" y1="152" x2="763" y2="168" stroke="#4E5864" stroke-opacity="0.5" stroke-width="1.2" marker-end="url(#ar)"/>
+<text x="26" y="226" text-anchor="start" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="0.8" fill="#7B8592">all research, knowledge, recommendation and build logic is unchanged — it is now behind an API</text>
+</svg>

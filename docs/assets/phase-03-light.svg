@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 234" width="1000" height="234" role="img" aria-label="Phase 3 pipeline">
+<title>Phase 3 pipeline</title>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4E5864" fill-opacity="0.75"/></marker><marker id="aa" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#C2410C"/></marker></defs>
+<rect width="1000" height="234" fill="#FFFFFF"/>
+<text x="26" y="30" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" letter-spacing="2.2" fill="#7B8592">PHASE 03 · STATE, BRANCHING, AND A PLACE TO PAUSE</text>
+<rect x="26.0" y="66" width="165.6" height="58" rx="5" fill="none" stroke="#12161C" stroke-opacity="0.26" stroke-width="1"/>
+<text x="108.8" y="93.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" letter-spacing="1.2" fill="#12161C">PLAN</text>
+<text x="108.8" y="110.0" text-anchor="middle" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#7B8592">sub-questions</text>
+<rect x="221.6" y="66" width="165.6" height="58" rx="5" fill="none" stroke="#12161C" stroke-opacity="0.26" stroke-width="1"/>
+<text x="304.4" y="93.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" letter-spacing="1.2" fill="#12161C">RETRIEVE</text>
+<text x="304.4" y="110.0" text-anchor="middle" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#7B8592">vector + rerank</text>
+<line x1="196.6" y1="95.0" x2="217.6" y2="95.0" stroke="#4E5864" stroke-opacity="0.5" stroke-width="1.2" marker-end="url(#ar)"/>
+<rect x="417.2" y="66" width="165.6" height="58" rx="5" fill="none" stroke="#12161C" stroke-opacity="0.26" stroke-width="1"/>
+<text x="500.0" y="93.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" letter-spacing="1.2" fill="#12161C">GRADE</text>
+<text x="500.0" y="110.0" text-anchor="middle" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#7B8592">good enough?</text>
+<line x1="392.2" y1="95.0" x2="413.2" y2="95.0" stroke="#4E5864" stroke-opacity="0.5" stroke-width="1.2" marker-end="url(#ar)"/>
+<rect x="612.8" y="66" width="165.6" height="58" rx="5" fill="none" stroke="#12161C" stroke-opacity="0.26" stroke-width="1"/>
+<text x="695.5999999999999" y="93.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" letter-spacing="1.2" fill="#12161C">SYNTHESISE</text>
+<text x="695.5999999999999" y="110.0" text-anchor="middle" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#7B8592">compare · score</text>
+<line x1="587.8" y1="95.0" x2="608.8" y2="95.0" stroke="#4E5864" stroke-opacity="0.5" stroke-width="1.2" marker-end="url(#ar)"/>
+<rect x="808.4" y="66" width="165.6" height="58" rx="5" fill="none" stroke="#C2410C" stroke-opacity="0.95" stroke-width="1.5"/>
+<text x="891.1999999999999" y="93.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" letter-spacing="1.2" fill="#C2410C">APPROVE</text>
+<text x="891.1999999999999" y="110.0" text-anchor="middle" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#7B8592">human gate</text>
+<line x1="783.4" y1="95.0" x2="804.4" y2="95.0" stroke="#4E5864" stroke-opacity="0.5" stroke-width="1.2" marker-end="url(#ar)"/>
+<path d="M500.0 130 C500.0 172, 304.4 172, 304.4 132" fill="none" stroke="#4E5864" stroke-opacity="0.5" stroke-width="1.2" marker-end="url(#ar)"/>
+<text x="402.2" y="190" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="0.8" fill="#7B8592">retrieval weak → reformulate and retry</text>
+<rect x="801.1999999999999" y="176" width="180" height="44" rx="5" fill="none" stroke="#C2410C" stroke-opacity="0.95" stroke-width="1.5"/>
+<text x="891.1999999999999" y="202.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" letter-spacing="1.2" fill="#C2410C">KNOWLEDGE STORE</text>
+<text x="26" y="226" text-anchor="start" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="0.8" fill="#7B8592">the workflow genuinely has state, loops and approval points — that, not fashion, is why a graph earns its place</text>
+</svg>
