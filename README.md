@@ -9,6 +9,9 @@ It is deliberately built **ten times**. Same product, next layer of technology e
 
 ---
 
+- Val and Trevor
+
+
 ## The four loops
 
 <picture>
@@ -27,6 +30,8 @@ It is deliberately built **ten times**. Same product, next layer of technology e
 Design in full: **[docs/master-blueprint.md](docs/master-blueprint.md)** · Everything to read and study: **[docs/resources.md](docs/resources.md)**
 
 ---
+- Val And Trevor
+
 
 ## The method
 
